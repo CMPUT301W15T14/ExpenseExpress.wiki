@@ -86,7 +86,7 @@
 
 * [[US08.07.01 Return Submitted Claim as not Approved]]
 
-* [[US08.08.01 Approve a Submitted Expense Claim]]\
+* [[US08.08.01 Approve a Submitted Expense Claim]]
 
 **Expense Claims / Offline**
 
