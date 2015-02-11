@@ -34,6 +34,8 @@
 
 * [[US04.02.01 Expense Category]]
 
+* [[US04.03.01 Expense Item's Currency Unit]]
+
 * [[US04.04.01 Flag an Expense Item with an Incompleteness Indicator]]
 
 * [[US04.05.01 View Expense Item and its Details]]
