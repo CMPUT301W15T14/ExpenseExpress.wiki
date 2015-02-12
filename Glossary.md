@@ -32,4 +32,4 @@ An Expense Claim has:
 
 
 ### Expense Item
-(see **Expense**)
+(see [**Expense**] ((https://github.com/CMPUT301W15T14/ExpenseExpress)))
