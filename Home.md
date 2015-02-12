@@ -5,6 +5,8 @@ Welcome to the ExpenseExpress wiki!
 
 [[Use Cases]]
 
+[[Storyboard]]
+
 [[Glossary]]
 
 [[Release Plan]]
