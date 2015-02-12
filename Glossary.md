@@ -3,6 +3,8 @@
 ### Approver
 Someone who evaluates **Expense Claims** completed by **Claimants**, comments on and approves or rejects them.
 
+
+
 # C
 
 ### Category
@@ -46,6 +48,8 @@ A specific form of money. The following is a list of possible Currencies within 
 
 ### Currency Unit
 (See [**Currency**](#currency))
+
+
 
 # E
 
