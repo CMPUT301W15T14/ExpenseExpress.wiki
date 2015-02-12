@@ -1,4 +1,4 @@
-## Regarding an Individual Expense Item
+### Regarding an Individual Expense Item
 
 * [[UC4.1 Create more than one Expense Item per Expense Claim]]
 
