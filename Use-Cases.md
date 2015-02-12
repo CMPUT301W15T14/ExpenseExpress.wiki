@@ -35,8 +35,7 @@ Test Source |[LINK](LINK)
 |Actors:| User, Author
 |Preconditions:| An expense item has been initialized already
 |Postconditions:| The expense item's category matches one from the preset list
-Basic Flow:|1. User 
-||1. User taps on the category field
+Basic Flow:|1. User taps on the category field
 ||2. App delivers a dialog showing the list of choices as specified by US04.02.01
 ||3. User chooses a category from the list
 ||4. App saves that category for the expense
