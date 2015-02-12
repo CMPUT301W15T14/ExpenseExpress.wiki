@@ -58,7 +58,7 @@ Basic Flow:|1. User starts at the main page
 ||3. Goes to the manage tags page, which shows a list of tags
 ||4. There user can add, delete, or rename tags
 ||5. Return to main page
-Exception:N/A
+|Exception:|N/A
 Test Descriptions:|Add a tag into a arraylist called tags and return that tag to see if it was added properly
 ||Rename that tag and return it again to see if it was renamed
 ||Delete that tag and check if the list is empty or not
