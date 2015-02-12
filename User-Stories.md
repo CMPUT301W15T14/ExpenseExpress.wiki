@@ -146,4 +146,4 @@ As an approver, I want to approve a submitted expense claim that was approved, d
 ## Expense Claims / Offline
 
 ### US09.01.01
-As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
+As a claimant, I want to make and work on expense claims and items while offline, and [push](Glossary#push) application and expense information online once I get connectivity.
