@@ -18,19 +18,19 @@
 
   2 out of 2
 
- - [US02.01.01 List Expense Claims](use-cases#uc21)
+ - [US02.01.01 List Expense Claims](user-stories#us020101)
 
- - [US02.02.01 Sort Expense Claims by Starting Date](use-cases#uc21)
+ - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201)
 
 **Expense Claims / Tags**
 
   3 out of 3
 
-  - [US03.01.01 Give Tags to Expense Claim](use-cases#uc31)
+  - [US03.01.01 Give Tags to Expense Claim](user-stories#us030101)
 
-  - [US03.02.01 Manage Tags](use-cases#uc32)
+  - [US03.02.01 Manage Tags](user-stories#us030201)
  
-  - [US03.03.01 Filter Expense Claim by Tags](use-cases#uc33)
+  - [US03.03.01 Filter Expense Claim by Tags](user-stories#us030301)
 
 **Expense Items / Overall**
   
