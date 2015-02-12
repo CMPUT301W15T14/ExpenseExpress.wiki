@@ -1,9 +1,6 @@
 # Use Cases
 
-### Topic name example
-[[UC#.#]]
 
-[[UC#.#]]
 
 ### Relating to individual [Expense Items](Glossary#expense)
 * [[UC4.1 - Within a claim, store and remove one or more expense items]]
