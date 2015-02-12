@@ -43,7 +43,7 @@ A Claim has:
 Someone who seeks reimbursement for work-related travel costs by filling out **Expense Claim(s)** and uploading them to an **Approver**.
 
 ### Claim Status
-A status given to each **Claim** regarding it's current position in the overall ExpenseExpress process.
+A status given to each **Claim** regarding it's current position in the overall applications process.
 - [**Approved**](#approved)
 - [**In Progress**](#in-progress)
 - [**Submitted**](#submitted)
