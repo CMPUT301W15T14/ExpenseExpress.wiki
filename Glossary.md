@@ -12,7 +12,7 @@ See **Expense Claim**
 Someone who completes **Expense Claim(s)** and uploads them to an **Approver**.
 
 ### Claim Item
-See **Expense Claim**
+(see [**Expense Claim**](#expense_claim))
 
 # E
 
@@ -32,4 +32,4 @@ An Expense Claim has:
 
 
 ### Expense Item
-(see [#expense])
+(see [**Expense**](#expense))
