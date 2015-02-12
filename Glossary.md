@@ -32,4 +32,4 @@ An Expense Claim has:
 
 
 ### Expense Item
-(see (#expense))
+(see [#expense])
