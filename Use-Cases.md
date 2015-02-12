@@ -64,9 +64,9 @@ Basic Flow:|1. User taps on the category field
 ||3. User chooses a category from the list
 ||4. App saves that category for the expense
 Exception:| None
-Test Description| Test description
-||Test action description
-Test Source |[LINK](LINK) 
+Test Description| Tests whether category is properly set
+|| Tests the predefined list of category's existence
+Test Source |[https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java) 
 
 |UC4.3|    |
 |---|---|
