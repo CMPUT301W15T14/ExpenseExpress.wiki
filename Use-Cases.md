@@ -1,5 +1,28 @@
 # Use Cases
 
+
+|UC2.1|    |
+|---|---|
+|Use case name:| List Expense Claims
+Related User Stories:| [US02.01.01](user-stories#us020101)
+|| [US02.02.01](user-stories#us020201)
+|Brief description:| Allow the Claimant to view all expense claims ordered by starting date of travel, and in order from most recent to oldest.
+|Triggering event:| Claimant wants to view a list of all expense claims.
+|Actors:| Claimant
+|Preconditions:| A claim must exist.
+|Postconditions:| System must display a list of ordered expense claims.
+Basic Flow:|1. User opens the application.
+||2. System loads list of all claims related to user.
+||3. System displays claims, ordered by start date, and newest to oldest.
+Exception:|1. "Claim does not exist"
+||2.1 System initiates user to create a new claim. 
+Test Description| Test visibility of the claim list.
+|| Test adding/removing claims to the list.
+|| Test the proper ordering of claims in the list.
+Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+
+
+
 |UC4.1|    |
 |---|---|
 |Use case name:| Adding/initializing and remove multiple expense items
