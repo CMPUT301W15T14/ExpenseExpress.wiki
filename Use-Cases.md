@@ -2,8 +2,8 @@
 
 |UC4.1|    |
 |---|---|
-|Use case name:| Store and remove multiple expense items
-|Related User Stories:| [US04.01.01](user-stories#us040101) (Storing); [US04.07.01](user-stories#us040701) (Removing); [US04.08.01](user-stories#us040801) (Navigation)
+|Use case name:| Adding/initializing and remove multiple expense items
+|Related User Stories:| [US04.01.01](user-stories#us040101) (Adding/initializing); [US04.07.01](user-stories#us040701) (Removing); [US04.08.01](user-stories#us040801) (Navigation)
 |Brief description:| Within a [claim](glossary#claim), store and remove one or more [expense](glossary#expense) items. In the claim model (ClaimModel.class), include a collection (ArrayList<ExpenseModel>) for adding and removing multiple expenses (each with fields corresponding to date, category, description, amount and currency unit, belonging to ExpenseModel).
 |Triggering event:| Actor wants to add expense item(s) to a specific expense claim and give them values for date, category, description, amount and currency unit, and then remove the ones he/she didn't want to keep.
 |Actors:| User, Author
