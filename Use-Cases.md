@@ -317,7 +317,7 @@ Test Source:|
 |UC7.2|     |
 |---|---|
 |User Case Name:|Returned Expense Claim
-|Related User Stories:| [US07.03.01](user-stories#us070301); [US07.05.01](user-stories#us070501)
+|Related User Stories:| [US07.03.01](user-stories#us070301)(returned claim); [US07.05.01](user-stories#us070501)(approver's name and comments)
 |Brief description:|Returns a submitted expense claim that was not approved
 |Triggering event:|When the approver does not approve of the submitted claim
 |Actors:|claimant
@@ -340,7 +340,7 @@ Test Source:|
 |UC7.3|     |
 |---|---|
 |User Case Name:|Approved Expense Claims
-|Related User Stories:| [US07.04.01](user-stories#us070401); [US07.05.01](user-stories#us070501)
+|Related User Stories:| [US07.04.01](user-stories#us070401)(approved Claims); [US07.05.01](user-stories#us070501)(approver's name and comments)
 |Brief description:|Change the status of an approved expense claim to approved
 |Triggering event:|When the approver approves a submitted expense list
 |Actors:|claimant
