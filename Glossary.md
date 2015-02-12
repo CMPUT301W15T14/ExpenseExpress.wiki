@@ -7,7 +7,7 @@ Someone who evaluates **Expense Claims** completed by **Claimants**, comments on
 
 ### Claim
 A request for reimbursement for work-related travel costs, written by a **Claimant** for an **Approver**.
-An Expense Claim has:
+A Claim has:
 - A list of **Expense Items**
 - A list of destinations with an optional associated reason for each destination
 - A date range of travel
