@@ -23,6 +23,7 @@
      * [UC2.1](use-cases#uc21)
 
  - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201)
+
      * [UC2.1](use-cases#uc21)
 
 **Expense Items / Overall**
