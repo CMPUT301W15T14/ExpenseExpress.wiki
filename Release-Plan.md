@@ -4,15 +4,15 @@
 
   5 out of 6
 
- - [US01.01.01 Record name, Start Date and End Date](use-cases#uc21)
+ - [US01.01.01 Record name, Start Date and End Date](use-stories#us010101)
 
- - [US01.02.01 Record Destinations and Associated Reasons](use-cases#uc21)
+ - [US01.02.01 Record Destinations and Associated Reasons](use-stories#us010201)
 
- - [US01.03.01 View Expense and its Details](use-cases#uc21)
+ - [US01.03.01 View Expense and its Details](use-stories#us010301)
 
- - [US01.04.01 Edit Expense Claim](use-cases#uc21)
+ - [US01.04.01 Edit Expense Claim](use-stories#us010401)
 
- - [US01.05.01 Delete Expense Claim](use-cases#uc21)
+ - [US01.05.01 Delete Expense Claim](use-stories#us010501)
 
 **Expense Claims / Listing**
 
