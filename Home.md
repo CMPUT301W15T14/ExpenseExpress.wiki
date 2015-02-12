@@ -1,8 +1,7 @@
 Welcome to the ExpenseExpress wiki!
 
+### Project Part 2
 [[User Stories]]
-
-[[User Storiez]]
 
 [[Use Cases]]
 
