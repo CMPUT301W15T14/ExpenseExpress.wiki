@@ -38,19 +38,19 @@
   
   8 out of 8
 
-  - [US04.01.01 Create Expenses for a Claim](use-cases#uc41)
+  - [US04.01.01 Create Expenses for a Claim](user-stories#us040101)
 
-  - [US04.02.01 Expense Category](use-cases#uc32)
+  - [US04.02.01 Expense Category](user-stories#us040201)
  
-  - [US04.03.01 Expense Item's Currency Unit](use-cases#uc33)
+  - [US04.03.01 Expense Item's Currency Unit](user-stories#us040301)
 
-  - [US04.04.01 Flag an Expense Item with an Incompleteness Indicator](use-cases#uc31)
+  - [US04.04.01 Flag an Expense Item with an Incompleteness Indicator](user-stories#us040401)
 
-  - [US04.05.01 View Expense Item and its Details](use-cases#uc32)
+  - [US04.05.01 View Expense Item and its Details](user-stories#us040501)
  
-  - [US04.06.01 Edit Expense Items](use-cases#uc33)
+  - [US04.06.01 Edit Expense Items](user-stories#us040601)
 
-  - [US04.07.01 Delete Expense Items](use-cases#uc41)
+  - [US04.07.01 Delete Expense Items](user-stories#us040701)
 
-  - [US04.08.01 Navigation for Expense Item](use-cases#uc41)
+  - [US04.08.01 Navigation for Expense Item](user-stories#us040801)
  
