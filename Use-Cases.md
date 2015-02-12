@@ -58,8 +58,7 @@ Basic Flow:|1. User starts at the main page
 ||3. Goes to the manage tags page, which shows a list of tags
 ||4. There user can add, delete, or rename tags
 ||5. Return to main page
-Exception:|1. "Claim does not exist"
-||1.1 System initiates user to create a new claim.
+Exception:N/A
 Test Descriptions:|Add a tag into a arraylist called tags and return that tag to see if it was added properly
 ||Rename that tag and return it again to see if it was renamed
 ||Delete that tag and check if the list is empty or not
@@ -80,9 +79,9 @@ Basic Flow:|1. User starts at the main page
 ||2. Press the filter by option on the top bar
 ||3. Shows a list of tags the user can check off 
 ||4. return to the main page and displays the list of expense claims filtered by checked tags
-Exception:|1. "Claim does not exist"
-||1.1 System initiates user to create a new claim.
-Test Descriptions:|1. Add a tag into a arraylist called tags. Using that tag return all expense claims with the same tag in its tag list.
+Exception:|1. "tag does not exist"
+||1.1 System initiates user manage tags
+Test Descriptions:|Add a tag into a arraylist called tags. Using that tag return all expense claims with the same tag in its tag list.
 Test Source:|
 
 
@@ -291,8 +290,6 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 
 
 
-
-
 |UC7.1|     |
 |---|---|
 |User Case Name:|Submit a Claim for Approval
@@ -314,6 +311,31 @@ Test Descriptions:|create a expense claim
 ||complete the expense claim and submit it. Return the status to check to see if it is submitted
 ||try to edit the claim and see if it allows the user to do it
 Test Source:|
+
+
+
+|UC7.2|     |
+|---|---|
+|User Case Name:|Returned Expense Claim
+|Related User Stories:| [US07.03.01](user-stories#us070301)
+|Brief description:|Returns a submitted expense claim that was not approved
+|Triggering event:|When the approver does not approve of the submitted claim
+|Actors:|claimant
+|Precondition:|A submitted claim
+|Postcondition:|The claim is returned and shows the status returned 
+Basic Flow:|1. User starts at the main page
+||2. User selects a expense claim and submits it
+||3. Approver does not approve it and returns it
+||4. The returned expense claim shows on the main page with the status returned
+Exception:|1. No submitted claims
+||1.1. Goes to the claim list page
+Test Descriptions:|Create a expense claim and submit it
+||Return the expense claim and change its status to returned. Return the status and see if it is the status returned
+||Attempt to edit the expense claim and then return the expense claim to see if it has changed
+Test Source:|
+
+
+
 
 |US09.01.01 |    |
 |---|---|
