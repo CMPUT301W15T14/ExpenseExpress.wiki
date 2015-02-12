@@ -56,5 +56,7 @@
 
 **Expense Items / Listing**
 
-  -[US05.01.01 List Expense Items](user-stories#us050101)
+   1 out of 1
+
+  - [US05.01.01 List Expense Items](user-stories#us050101)
  
