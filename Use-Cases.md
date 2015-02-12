@@ -1,4 +1,4 @@
-# **User Stories - Use cases**
+# **Use cases**
 
 **Expense Claims / Overall**
 
