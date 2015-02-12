@@ -1,7 +1,7 @@
 # Use Cases
 
 
-[uc21](https://github.com/CMPUT301W15T14/ExpenseExpress/wiki/Use-Cases#uc21)|UC2.1|    |
+|UC2.1|    |
 |---|---|
 |Use case name:| List Expense Claims
 Related User Stories:| [US02.01.01](user-stories#us020101)
