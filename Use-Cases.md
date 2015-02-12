@@ -208,7 +208,7 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 |Use case name:|List Expense Items
 |Brief description:| Claimant can list all the expense items for a expense claim.
 |Triggering event:| Claimant selects the expense that had been claimed.
-|Actors:|User, Author
+|Actors:|Claimant
 |Preconditions:| Claimant has to add expenses first.The expenses will show in order of entry.
 |Postconditions:| List all the expenses details(category, the textual description, amount spent, unit of currency) on the date picked by the claimant.show wheather thiere is A photographic receipt added into the list and also indicates the claim status(complete or incomplete).
 Basic Flow:|1. Claimant click on one claim in the claim list.
@@ -224,7 +224,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:|Take and Attach a Receipt to an Expense Item
 |Brief description:| Claimant can add a photograph of a receipt to an editable expense item.
 |Triggering event:| User click on add photo button.
-|Actors:|User, Author
+|Actors:|Claimant
 |Preconditions:|  Claimant has claim an expense or claiming an expense.
 |Postconditions:|  An photograph of areceipt is added to an expense.
 Basic Flow:|1. derp2
@@ -241,7 +241,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:|View Receipt for a Expense Item
 |Brief description:| Claimant can view the picture that attached to the expense.
 |Triggering event:| User click on "see attach" button.
-|Actors:|User, Author
+|Actors:|Claimant
 |Preconditions:| Claimant has added a picture to an expense.
 |Postconditions:|The picture added to this expense will show after claimant click "see attach" button.
 Basic Flow:|1. derp2
@@ -258,7 +258,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:|Edit Receipt for a Expense Item
 |Brief description:| Claimant can edit the picture add to the expense.
 |Triggering event:| when editing an expense click on "delete attach" button.
-|Actors:|User, Author
+|Actors:|Claimant
 |Preconditions:| Claimant had added a picture to an expense.
 |Postconditions:| The picture added to this expense will delete after claimant click "delete attach" button.
 Basic Flow:|1. derp2
@@ -275,7 +275,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:| Receipt Image File under 65536 bytes
 |Brief description:| The size of the picture that attached to the expense need to be under 65536 bytes.
 |Triggering event:| when adding a picture.
-|Actors:|User, Author
+|Actors:|Claimant
 |Preconditions:| Claimant has a picture to add to an expense.
 |Postconditions:| If the picture is bigger that 65536 bytes it will not be added and show that"the size of the imagine is too big".
 Basic Flow:|1. derp2
@@ -341,7 +341,7 @@ Test Source:|
 |Use case name:| Offline Work on Expense Claims
 |Brief description:| Claimant can edit or add expense claims and items while not connected to a Internet and push application and expense information online once get connectivity.
 |Triggering event:| while offline, the expense can be edit but not pushed. Once it goes online, all edited expense will be push
-|Actors:|User, Author
+|Actors:|Claimant
 |Preconditions:| No Internet access.
 |Postconditions:| Claimant can add and edit expense claim and items.
 Basic Flow:|1. derp2
