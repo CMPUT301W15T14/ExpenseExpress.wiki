@@ -211,11 +211,10 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 |Actors:|User, Author
 |Preconditions:| Claimant has to add expenses first.The expenses will show in order of entry.
 |Postconditions:| List all the expenses details(category, the textual description, amount spent, unit of currency) on the date picked by the claimant.show wheather thiere is A photographic receipt added into the list and also indicates the claim status(complete or incomplete).
-Basic Flow:|1. derp2
-||2. derp2
-||3. derp3
-Exception:|2. derpEP1
-||2. derpEP2
+Basic Flow:|1. Claimant click on one claim in the claim list.
+||2. Then show all he expense items with details(category, the textual description, amount spent, unit of currency).
+Exception:|1. No claim in claim list.
+||2. No expense items on the selected date range.
 Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.check if they are in expense list(should be 3) . <br> 3.check if the 3 expense Claims are not empty and including all the details. <be> 4. if any information is missing, show status as incomplete otherwise it will show compelete.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
