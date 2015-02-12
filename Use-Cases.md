@@ -41,11 +41,12 @@ Basic Flow:|1. User focuses on one claim
 ||7. User clicks "Delete" button for an expense
 ||8. App delivers confirmation dialog and user confirms
 ||9. App removes the expense from memory
-Exception:|1. 
-||2. 
-Test Description| Test description
-||Test action description
-Test Source |[LINK](LINK) 
+Exception:| 1. Claim does not exist
+|| 1.1 System initiates user to create a new claim.
+Test Description| Tests adding multiple expenses
+|| Tests Removing multiple expenses
+|| Tests Setting fields for multiple expenses when initializing them
+Test Source |[AddInializeRemoveMultipleExpensesTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/AddInializeRemoveMultipleExpensesTest.java) 
 
 
 
