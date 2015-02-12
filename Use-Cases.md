@@ -82,8 +82,6 @@ Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
 
-As a claimant, I want to view an expense item and its details.
-
 |UC4.5|    |
 |---|---|
 |Use case name:| View Expense Item and its Details
@@ -100,3 +98,4 @@ Exception:|1.
 Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
+
