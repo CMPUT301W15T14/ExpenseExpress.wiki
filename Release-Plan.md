@@ -22,9 +22,33 @@
 
  - [US02.02.01 Sort Expense Claims by Starting Date](use-cases#uc21)
 
+**Expense Claims / Tags**
+
+  3 out of 3
+
+  - [US03.01.01 Give Tags to Expense Claim](use-cases#uc31)
+
+  - [US03.02.01 Manage Tags](use-cases#uc32)
+ 
+  - [US03.03.01 Filter Expense Claim by Tags](use-cases#uc33)
+
 **Expense Items / Overall**
   
   8 out of 8
 
- - [[
+  - [US04.01.01 Create Expenses for a Claim](use-cases#uc41)
+
+  - [US04.02.01 Expense Category](use-cases#uc32)
+ 
+  - [US04.03.01 Expense Item's Currency Unit](use-cases#uc33)
+
+  - [US04.04.01 Flag an Expense Item with an Incompleteness Indicator](use-cases#uc31)
+
+  - [US04.05.01 View Expense Item and its Details](use-cases#uc32)
+ 
+  - [US04.06.01 Edit Expense Items](use-cases#uc33)
+
+  - [US04.07.01 Delete Expense Items](use-cases#uc41)
+
+  - [US04.08.01 Navigation for Expense Item](use-cases#uc41)
  
