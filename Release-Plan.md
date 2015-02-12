@@ -31,10 +31,13 @@
   3 out of 3
 
   - [US03.01.01 Give Tags to Expense Claim](user-stories#us030101)
+(Use case 3.1)
 
   - [US03.02.01 Manage Tags](user-stories#us030201)
+(Use case 3.2)
  
   - [US03.03.01 Filter Expense Claim by Tags](user-stories#us030301)
+(Use case 3.3)
 
 **Expense Items / Overall**
   
