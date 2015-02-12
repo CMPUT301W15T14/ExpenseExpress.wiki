@@ -20,9 +20,9 @@
 
   2 out of 2
 
- - [US02.01.01 List Expense Claims](user-stories#us020101)
+ - [US02.01.01 List Expense Claims](user-stories#us020101) (Check use case 2.1)
 
- - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201)
+ - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) (Check use case 2.1)
 
 **Expense Claims / Tags**
 
