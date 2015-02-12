@@ -19,6 +19,7 @@ An **Expense Item**'s classification. The following is the list of possible cate
 - Accommodation
 - Meal
 - Supplies
+(This is specified by [User Story 04.02.01](User-Stories#us040201))
 
 ### Claim
 (also known as **Claim Item** and **Expense Claim**)
@@ -45,6 +46,7 @@ A specific form of money. The following is a list of possible Currencies within 
 - CHF
 - JPY
 - CNY
+(This is specified by [User Story 04.03.01](User-Stories#us040301))
 
 ### Currency Unit
 (See [**Currency**](#currency))
