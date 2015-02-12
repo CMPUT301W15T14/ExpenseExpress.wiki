@@ -19,20 +19,33 @@ An **Expense Item**'s classification. The following is the list of possible cate
 - Supplies
 
 ### Claim
+(also known as **Claim Item** and **Expense Claim**)
 A request for reimbursement for work-related travel costs, written by a **Claimant** for an **Approver**.
 A Claim has:
 - A list of **Expense Items**
 - A list of destinations with an optional associated reason for each destination
 - A date range of travel
-- A tally for each currency involved
+- A tally for each **Curency** involved
 
 ### Claim Item
-(see [**Claim**](#claim))
+(See [**Claim**](#claim))
 
 ### Claimant
 Someone who seeks reimbursement for work-related travel costs by filling out **Expense Claim(s)** and uploading them to an **Approver**.
 
+### Currency
+(also known as **Currency Unit**)
+A specific form of money. The following is a list of possible Currencies within scope for this app:
+- CAD
+- USD
+- EUR
+- GBP
+- CHF
+- JPY
+- CNY
 
+### Currency Unit
+(See [**Currency**](#currency))
 
 # E
 
@@ -48,9 +61,9 @@ An Expense has the following:
 
 
 ###  Expense Claim
-(see [**Claim**](#claim))
+(See [**Claim**](#claim))
 
 
 
 ### Expense Item
-(see [**Expense**](#expense))
+(See [**Expense**](#expense))
