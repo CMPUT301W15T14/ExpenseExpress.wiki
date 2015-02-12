@@ -63,7 +63,8 @@ Basic Flow:|1. User taps on the category field
 ||2. App delivers a dialog showing the list of choices as specified by US04.02.01
 ||3. User chooses a category from the list
 ||4. App saves that category for the expense
-Exception:| None
+Exception:|1. No expense items associated with claim
+||1.1. Open dialog to create new expense claim
 Test Description| Tests whether category is properly set
 || Tests the predefined list of category's existence
 Test Source |[ExpenseCategoryTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java) 
@@ -81,7 +82,8 @@ Basic Flow:|1. User taps on the currency field
 ||2. App delivers a dialog showing the list of choices as specified by US04.03.01
 ||3. User chooses a currency from the list
 ||4. App saves that currency for the expense
-Exception:| None
+Exception:|1. No expense items associated with claim
+||1.1. Open dialog to create new expense claim
 Test Description| Tests whether currency is properly set
 || Tests the predefined list of currency's existence
 Test Source |[ExpenseCurrencyTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCurrencyTest.java)
@@ -99,7 +101,8 @@ Basic Flow:|1. User taps the Flag button for a specific expense
 ||2. App flags the expense as incomplete
 ||3. User taps the same button
 ||4. App removes the incomplete flag
-Exception:| None
+Exception:|1. No expense items associated with claim
+||1.1. Open dialog to create new expense claim
 Test Description| Tests raising and removing the flag
 Test Source |[IncompletenessFlagTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/IncompletenessFlagTest.java)
 
@@ -114,11 +117,10 @@ Test Source |[IncompletenessFlagTest.java](https://github.com/CMPUT301W15T14/Exp
 |Postconditions:| Nothing has changed in the data models
 Basic Flow:|1. User selects an expense item
 ||2. App delivers its details
-Exception:|1. 
-||2. 
-Test Description| Test description
-||Test action description
-Test Source |[LINK](LINK) 
+Exception:|1. No expense items associated with claim
+||1.1. Open dialog to create new expense claim
+Test Description| Tests getting the detail fields after they have been initialized
+Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
 
 |UC4.6|    |
 |---|---|
@@ -136,4 +138,4 @@ Basic Flow:|1. User taps one of the expense item's fields other than category an
 Exception:|1. Status is not _In Progess_ or _Returned_.
 ||1.1. User shouldn't have been allowed to open a dialog to edit the fields
 Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
-Test Source |[LINK](LINK) 
+Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
