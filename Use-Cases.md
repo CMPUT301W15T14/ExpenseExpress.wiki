@@ -1,7 +1,5 @@
 # Use Cases
 
-# 4.1
-
 |UC4.1|    |
 |---|---|
 |Use case name:| Store and remove multiple expense items
@@ -26,7 +24,7 @@ Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
 
-# 4.2
+
 
 |UC 4.2|    |
 |---|---|
