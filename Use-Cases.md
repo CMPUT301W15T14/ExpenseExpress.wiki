@@ -22,6 +22,71 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 
 
 
+|UC3.1|     |
+|---|---| 
+|User Case Name:|Give Tags to Expense Claim 
+|Related User Stories:|[US03.01.01](user-stories#us030101)
+|Brief description:|Allows the user to give tags to their expense claims
+|Triggering event:|When the user creates a new or edit expense claims
+|Actors:|Claimant
+|Precondition:|User must create a expense claim or already have one created to add tags.
+|Postcondition:|After adding tags, the tags will be displayed under the expense claim.
+Basic Flow:|1. The user starts at maim page that shows a list of expense items
+||2. create a expense claim or select an existing expense claim
+||3. User select add tags when creating an expense claim or editing an existing one
+||4. return to the main page
+||5. The user can see a list of expense claim and the tags below each claim
+Exception:|1. "Claim does not exist"
+||1.1 System initiates user to create a new claim.
+Test Descriptions:|Add tags into the tag list in the claim model class and then return the list to see if the tags were added properly.
+Test Source:|
+
+
+
+
+|UC3.2|    |
+|---|---| 
+|User Case Name:|Manage Tags
+|Related User Stories:|[US03.02.01](user-stories#us030201)
+|Brief description:|Allows the user to manage their tags. For example listing the available tags, adding a tag, renaming a tag, and deleting a tag.
+|Triggering event:|User chooses the manage tag option on the main page.
+|Actors:|Claimant
+|Precondition:|N/A
+|Postcondition:|System shows the list of tags
+Basic Flow:|1. User starts at the main page
+||2. Press the manage tags button at the bottom
+||3. Goes to the manage tags page, which shows a list of tags
+||4. There user can add, delete, or rename tags
+||5. Return to main page
+Exception:|1. "Claim does not exist"
+||1.1 System initiates user to create a new claim.
+Test Descriptions:|Add a tag into a arraylist called tags and return that tag to see if it was added properly
+||Rename that tag and return it again to see if it was renamed
+||Delete that tag and check if the list is empty or not
+Test Source:|
+
+
+
+|UC3.3|     |
+|---|---|
+|User Case Name:|Filter Expense Claim by Tags
+|Related User Stories:|[US03.03.01](user-stories#us030301)
+|Brief description:|Allows the user to filter the expense claims by tags
+|Triggering event:|User choose filter by tags on the top bar on the main page
+|Participating Actors:|Claimant
+|Precondition:|There are existing tags
+|Postcondition:|System filter the expense claims by tags
+Basic Flow:|1. User starts at the main page
+||2. Press the filter by option on the top bar
+||3. Shows a list of tags the user can check off 
+||4. return to the main page and displays the list of expense claims filtered by checked tags
+Exception:|1. "Claim does not exist"
+||1.1 System initiates user to create a new claim.
+Test Descriptions:|1. Add a tag into a arraylist called tags. Using that tag return all expense claims with the same tag in its tag list.
+Test Source:|
+
+
+
 |UC4.1|    |
 |---|---|
 |Use case name:| Adding/initializing and remove multiple expense items
@@ -138,3 +203,27 @@ Exception:|1. Status is not _In Progess_ or _Returned_.
 ||1.1. User shouldn't have been allowed to open a dialog to edit the fields
 Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
 Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
+
+
+
+|UC7.1|     |
+|---|---|
+|User Case Name:|Submit a Claim for Approval
+|Related User Stories:| [US07.01.01](user-stories#us070101)
+|Brief description:|Allows the user to submit an expense claim for approval
+|Triggering event:|When the user selects an expense claim and then chooses submit on the claim summary page
+|Actors:|Claimant
+|Precondition:|There is a completed existing claim
+|Postcondition:|System shows that the claim is submitted by changing its status to submitted.
+Basic Flow:|1. User starts at the main page
+||2. User selects a expense claim
+||3. Goes to the claim summary page
+||4. User presses the submit button on the bottom
+||5. Return to the main page and the selected claim shows that the claim status is submitted
+Exception:|1. Warning if claimant submits an incomplete expense claim.
+||1.1. Goes to the edit expense claim page
+Test Descriptions:|create a expense claim
+||try to submit an incomplete expense claim and check to see if it is allowed
+||complete the expense claim and submit it. Return the status to check to see if it is submitted
+||try to edit the claim and see if it allows the user to do it
+Test Source:|
