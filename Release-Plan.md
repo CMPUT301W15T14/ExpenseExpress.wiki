@@ -19,6 +19,7 @@
   2 out of 2
 
  - [[US02.01.01 List Expense Claims]]
+     * [UC2.1](use-cases#uc21)
 
  - [[US02.02.01 Sort Expense Claims by Starting Date]]
 
