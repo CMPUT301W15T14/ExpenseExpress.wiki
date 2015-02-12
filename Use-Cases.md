@@ -1,5 +1,6 @@
 # Use Cases
 
+# 4.1
 
 |UC4.1|    |
 |---|---|
@@ -25,7 +26,7 @@ Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
 
-# .
+# 4.2
 
 |UC 4.2|    |
 |---|---|
