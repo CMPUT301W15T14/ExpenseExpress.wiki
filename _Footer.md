@@ -1,1 +1,1 @@
-Part 2
+First draft of glossary done. Please review it and add to it -John
