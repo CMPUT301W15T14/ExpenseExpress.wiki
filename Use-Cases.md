@@ -17,8 +17,8 @@ Basic Flow:|1. User focuses on one claim
 ||5. App initializes the expense with the completed fields and leaves the remaining fields empty
 ||6. Repeat 2-5 for multiple expenses
 ||7. User clicks "Delete" button for an expense
-||8. App delivers confirmation dialog
-||9. 
+||8. App delivers confirmation dialog and user confirms
+||9. App removes the expense from memory
 Exception:|1. 
 ||2. 
 Test Description| Test description
