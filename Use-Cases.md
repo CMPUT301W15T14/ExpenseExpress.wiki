@@ -226,7 +226,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |UC7.1|     |
 |---|---|
 |User Case Name:|Submit a Claim for Approval
-|Related User Stories:| [US07.01.01](user-stories#us070101)
+|Related User Stories:| [US07.01.01](user-stories#us070101)(submit claim); [US07.02.01](user-stories#us070201)(Visual warning)
 |Brief description:|Allows the user to submit an expense claim for approval
 |Triggering event:|When the user selects an expense claim and then chooses submit on the claim summary page
 |Actors:|Claimant
