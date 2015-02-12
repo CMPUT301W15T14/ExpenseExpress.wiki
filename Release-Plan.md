@@ -53,4 +53,8 @@
   - [US04.07.01 Delete Expense Items](user-stories#us040701)
 
   - [US04.08.01 Navigation for Expense Item](user-stories#us040801)
+
+**Expense Items / Listing**
+
+  -[US05.01.01 List Expense Items](user-stories#us050101)
  
