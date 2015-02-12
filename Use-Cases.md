@@ -3,7 +3,7 @@
 
 
 ### Relating to individual [Expense Items](Glossary#expense)
-* [[UC4.1 - Within a claim, store and remove one or more expense items]]
+* [[UC4.1 - Store and remove multiple expense items]]
 
 * [[UC4.2 - Edit an expense's fields]]
 
