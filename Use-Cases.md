@@ -1,12 +1,12 @@
 # Use Cases
 
-### Topic name
+### Topic name example
 [[UC#.#]]
 
 [[UC#.#]]
 
 ### Relating to individual [Expense Items](Glossary#expense)
-[[UC4.1]]
+[[UC4.1 - Storing more one or more [Expense](Glossay#expense) associated with a specific [Claim](Glossary#claim)]]
 
 [[UC4.2]]
 
