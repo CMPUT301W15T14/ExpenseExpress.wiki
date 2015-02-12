@@ -1,4 +1,6 @@
-* [[UC4.1]]
+Use Cases Regarding an Individual Expense Item
+
+* [[UC4.1 Create more than one Expense Item per Expense Claim]]
 
 * [[UC4.2]]
 
