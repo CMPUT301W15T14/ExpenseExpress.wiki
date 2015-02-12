@@ -4,6 +4,9 @@
 Someone who evaluates **Expense Claims** completed by **Claimants**, comments on and approves or rejects them.
 # 
 
+### Approved
+A **Claim**'s status after an **Approver** has accepted a **Submitted** claim.
+(See [**Claim Status**](#claimstatus))
 
 # C
 
@@ -38,6 +41,13 @@ A Claim has:
 
 ### Claimant
 Someone who seeks reimbursement for work-related travel costs by filling out **Expense Claim(s)** and uploading them to an **Approver**.
+
+### Claim Status
+A status given to each **Claim** regarding it's current position in the overall ExpenseExpress process.
+- **Approved**
+- **In Progress**
+- **Submitted**
+- **Returned**
 
 ### Currency
 (also known as **Currency Unit**)
@@ -80,8 +90,24 @@ An Expense has the following:
 ### Expense Item
 (See [**Expense**](#expense))
 
+# I
+### In Progress
+A **Claim**'s status that is currently being worked on/edited by a **Claimant**.
+(See [**Claim Status**](#claimstatus))
+
 # P
 ### Push
 (Specifically relating to [User Story 09.01.01](User-Stories#us090101))
 
 Upload the **Claims** (with their corresponding **Expenses** from the app to the server, from where an **Approver** or the **Claimant** can retrieve it. Pushing is done automatically by the app, and when it cannot be done (when the user is offline), the user will still be able to record and view information.
+
+# S
+### Submitted
+A **Claim**'s status after a **Claimant** has **Push**ed a claim from the app to the server for further approval.
+(See [**Claim Status**](#claimstatus))
+
+# R
+### Returned
+A **Claim**'s status after an **Approver** has rejected a **Submitted** claim.
+(See [**Claim Status**](#claimstatus))
+
