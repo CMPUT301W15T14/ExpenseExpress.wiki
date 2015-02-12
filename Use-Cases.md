@@ -100,9 +100,8 @@ Basic Flow:|1. User taps the Flag button for a specific expense
 ||3. User taps the same button
 ||4. App removes the incomplete flag
 Exception:| None
-Test Description| Test description
-||Test action description
-Test Source |[LINK](LINK) 
+Test Description| Tests raising and removing the flag
+Test Source |[IncompletenessFlagTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/IncompletenessFlagTest.java)
 
 |UC4.5|    |
 |---|---|
@@ -134,8 +133,7 @@ Basic Flow:|1. User taps one of the expense item's fields other than category an
 ||2. App delivers dialog corresponding to the field
 ||3. User inputs new information to update the field
 ||4. App updates the field
-Exception:|1. 
-||2. 
-Test Description| Test description
-||Test action description
+Exception:|1. Status is not _In Progess_ or _Returned_.
+||1.1. User shouldn't have been allowed to open a dialog to edit the fields
+Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
 Test Source |[LINK](LINK) 
