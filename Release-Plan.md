@@ -20,9 +20,9 @@
 
   2 out of 2
 
- - [US02.01.01 List Expense Claims](user-stories#us020101) (Check use case 2.1)
+ - [US02.01.01 List Expense Claims](user-stories#us020101) (Use case 2.1)
 
- - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) (Check use case 2.1)
+ - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) (Use case 2.1)
 
 **Expense Claims / Tags**
 
@@ -38,21 +38,21 @@
   
   8 out of 8
 
-  - [US04.01.01 Create Expenses for a Claim](user-stories#us040101)
+  - [US04.01.01 Create Expenses for a Claim](user-stories#us040101) (Use case 4.1)
 
-  - [US04.02.01 Expense Category](user-stories#us040201)
+  - [US04.02.01 Expense Category](user-stories#us040201) (Use case 4.2)
  
-  - [US04.03.01 Expense Item's Currency Unit](user-stories#us040301)
+  - [US04.03.01 Expense Item's Currency Unit](user-stories#us040301) (Use case 4.3)
 
-  - [US04.04.01 Flag an Expense Item with an Incompleteness Indicator](user-stories#us040401)
+  - [US04.04.01 Flag an Expense Item with an Incompleteness Indicator](user-stories#us040401) (Use case 4.4)
 
-  - [US04.05.01 View Expense Item and its Details](user-stories#us040501)
+  - [US04.05.01 View Expense Item and its Details](user-stories#us040501) (Use case 4.5)
  
-  - [US04.06.01 Edit Expense Items](user-stories#us040601)
+  - [US04.06.01 Edit Expense Items](user-stories#us040601) (Use case 4.2, 4.3, 4.6)
 
-  - [US04.07.01 Delete Expense Items](user-stories#us040701)
+  - [US04.07.01 Delete Expense Items](user-stories#us040701) (Use case 4.1)
 
-  - [US04.08.01 Navigation for Expense Item](user-stories#us040801)
+  - [US04.08.01 Navigation for Expense Item](user-stories#us040801) (Use case 4.1)
 
 **Expense Items / Listing**
 
