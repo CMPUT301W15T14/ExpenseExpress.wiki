@@ -76,4 +76,4 @@ An Expense has the following:
 ### Push
 (Specifically relating to [User Story 09.01.01](User-Stories#us090101))
 
-Upload the information (**Claim**s, approvals, comments) from the app to the server, so that the second party can retrieve it. Pushing is done automatically by the app, and when it cannot be done (when the user is offline), the user will still be able to record and view information.
+Upload the **Claims** (with their corresponding **Expenses** from the app to the server, from where an **Approver** or the **Claimant** can retrieve it. Pushing is done automatically by the app, and when it cannot be done (when the user is offline), the user will still be able to record and view information.
