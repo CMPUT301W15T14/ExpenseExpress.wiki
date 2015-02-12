@@ -1,8 +1,6 @@
 # Use Cases
 
 
-### Use Case 4.1
-
 |UC4.1|    |
 |---|---|
 |Use case name:| Store and remove multiple expense items
