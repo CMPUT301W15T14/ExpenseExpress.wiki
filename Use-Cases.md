@@ -81,11 +81,10 @@ Basic Flow:|1. User taps on the currency field
 ||2. App delivers a dialog showing the list of choices as specified by US04.03.01
 ||3. User chooses a currency from the list
 ||4. App saves that currency for the expense
-Exception:|1. 
-||2. 
-Test Description| Test description
-||Test action description
-Test Source |[LINK](LINK) 
+Exception:| None
+Test Description| Tests whether currency is properly set
+|| Tests the predefined list of currency's existence
+Test Source |[ExpenseCurrencyTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCurrencyTest.java)
 
 |UC4.4|    |
 |---|---|
@@ -100,8 +99,7 @@ Basic Flow:|1. User taps the Flag button for a specific expense
 ||2. App flags the expense as incomplete
 ||3. User taps the same button
 ||4. App removes the incomplete flag
-Exception:|1. 
-||2. 
+Exception:| None
 Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
