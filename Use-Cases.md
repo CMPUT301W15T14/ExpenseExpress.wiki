@@ -43,3 +43,22 @@ Exception:| None
 Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
+
+|UC4.3|    |
+|---|---|
+|Use case name:| Expense Item's Currency Unit
+|Related User Story:| [US04.03.01](user-stories#us040301)
+|Brief description:| From a preset list of [currencies](glossary#currency) (CAD, USD, EUR, GBP, CHF, JPY, or CNY), an expense item will be associated with one of them.
+|Triggering event:| Actor wants to specify the currency of an expense item from a preset list.
+|Actors:| User, Author
+|Preconditions:| An expense item has been initialized already.
+|Postconditions:| The expense item's currency unit matches one from the preset list that the user picked.
+Basic Flow:|1. User taps on the currency field
+||2. App delivers a dialog showing the list of choices as specified by US04.03.01
+||3. User chooses a currency from the list
+||4. App saves that currency for the expense
+Exception:|1. 
+||2. 
+Test Description| Test description
+||Test action description
+Test Source |[LINK](LINK) 
