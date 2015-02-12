@@ -6,7 +6,7 @@ Someone who evaluates **Expense Claims** completed by **Claimants**, comments on
 
 ### Approved
 A **Claim**'s status after an **Approver** has accepted a **Submitted** claim.
-(See [**Claim Status**](#claim status))
+(See [**Claim Status**](#claim-status))
 
 # C
 
@@ -45,7 +45,7 @@ Someone who seeks reimbursement for work-related travel costs by filling out **E
 ### Claim Status
 A status given to each **Claim** regarding it's current position in the overall ExpenseExpress process.
 - [**Approved**](#approved)
-- [**In Progress**](#in progress)
+- [**In Progress**](#in-progress)
 - [**Submitted**](#submitted)
 - [**Returned**](#returned)
 
@@ -93,7 +93,7 @@ An Expense has the following:
 # I
 ### In Progress
 A **Claim**'s status that is currently being worked on/edited by a **Claimant**.
-(See [**Claim Status**](#claim status))
+(See [**Claim Status**](#claim-status))
 
 # P
 ### Push
@@ -104,10 +104,10 @@ Upload the **Claims** (with their corresponding **Expenses** from the app to the
 # S
 ### Submitted
 A **Claim**'s status after a **Claimant** has **Push**ed a claim from the app to the server for further approval.
-(See [**Claim Status**](#claim status))
+(See [**Claim Status**](#claim-status))
 
 # R
 ### Returned
 A **Claim**'s status after an **Approver** has rejected a **Submitted** claim.
-(See [**Claim Status**](#claim status))
+(See [**Claim Status**](#claim-status))
 
