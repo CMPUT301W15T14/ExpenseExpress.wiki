@@ -29,7 +29,7 @@ Test Source |[LINK](LINK)
 |UC 4.2|    |
 |---|---|
 |Use case name:| Expense Category
-|Related User Stories| [US04.02.01](user-stories#us040201)
+|Related User Stories| [US04.02.01](user-stories#us040201) (Category); [US04.06.01](user-stories#us040601) (Editing fields in general)
 |Brief description:| From a preset list of [categories](glossary#category), namely air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, and supplies, an expense item will be associated with one of them.
 |Triggering event:| Actor wants to specify the category of an expense item from a preset list.
 |Actors:| User, Author
@@ -47,7 +47,7 @@ Test Source |[LINK](LINK)
 |UC4.3|    |
 |---|---|
 |Use case name:| Expense Item's Currency Unit
-|Related User Story:| [US04.03.01](user-stories#us040301)
+|Related User Story:| [US04.03.01](user-stories#us040301) (Currency); [US04.06.01](user-stories#us040601) (Editing fields in general)
 |Brief description:| From a preset list of [currencies](glossary#currency) (CAD, USD, EUR, GBP, CHF, JPY, or CNY), an expense item will be associated with one of them.
 |Triggering event:| Actor wants to specify the currency of an expense item from a preset list.
 |Actors:| User, Author
@@ -99,3 +99,21 @@ Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
 
+|UC4.6|    |
+|---|---|
+|Use case name:| Edit Expense Items
+|Related User Stories:| [US04.06.01](user-stories#us040601)
+|Brief description:| Edit an expense item and its fields, when the status of its parent expense claim is _In Progress_ or _Returned_.
+|Triggering event:| Actor wants to edit an expense item while changes are allowed.
+|Actors:| User, Author
+|Preconditions:| An expense item has been initialized already and the status of its parent expense claim is either _In Progress_ or _Returned_.
+|Postconditions:| The expense item has its fields changed as per the wishes of the Actor.
+Basic Flow:|1. User taps one of the expense item's fields other than category and currency (that is, date, amount, or description).
+||2. App delivers dialog corresponding to the field
+||3. User inputs new information to update the field
+||4. App updates the field
+Exception:|1. 
+||2. 
+Test Description| Test description
+||Test action description
+Test Source |[LINK](LINK) 
