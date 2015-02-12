@@ -66,7 +66,7 @@ Basic Flow:|1. User taps on the category field
 Exception:| None
 Test Description| Tests whether category is properly set
 || Tests the predefined list of category's existence
-Test Source |[https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java) 
+Test Source |[ExpenseCategoryTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java) 
 
 |UC4.3|    |
 |---|---|
