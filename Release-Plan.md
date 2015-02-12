@@ -18,10 +18,12 @@
 
   2 out of 2
 
- - [[US02.01.01 List Expense Claims]]
+ - [US02.01.01 List Expense Claims](user-stories#us020101)
+
      * [UC2.1](use-cases#uc21)
 
  - [[US02.02.01 Sort Expense Claims by Starting Date]]
+     * [UC2.1](use-cases#uc21)
 
 **Expense Items / Overall**
   
