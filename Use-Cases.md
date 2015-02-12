@@ -15,7 +15,7 @@ Basic Flow:|1. User opens the application.
 ||2. System loads list of all claims related to user.
 ||3. System displays claims, ordered by start date, and newest to oldest.
 Exception:|1. "Claim does not exist"
-||2.1 System initiates user to create a new claim. 
+||1.1 System initiates user to create a new claim. 
 Test Description| Test visibility of the claim list.
 || Test adding/removing claims to the list.
 || Test the proper ordering of claims in the list.
