@@ -208,13 +208,14 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 |Use case name:|List Expense Items
 |Brief description:| Claimant can list all the expense items for a expense claim.
 |Triggering event:| Claimant selects the expense that had been claimed.
-|Actors:|Claimant
+|Actors:|User, Author
 |Preconditions:| Claimant has to add expenses first.The expenses will show in order of entry.
 |Postconditions:| List all the expenses details(category, the textual description, amount spent, unit of currency) on the date picked by the claimant.show wheather thiere is A photographic receipt added into the list and also indicates the claim status(complete or incomplete).
-Basic Flow:|1. Claimant click on one claim in the claim list.
-||2. Then show all he expense items with details(category, the textual description, amount spent, unit of currency).
-Exception:|1. No claim in claim list.
-||2. No expense items on the selected date range.
+Basic Flow:|1. derp2
+||2. derp2
+||3. derp3
+Exception:|2. derpEP1
+||2. derpEP2
 Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.check if they are in expense list(should be 3) . <br> 3.check if the 3 expense Claims are not empty and including all the details. <be> 4. if any information is missing, show status as incomplete otherwise it will show compelete.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
@@ -224,7 +225,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:|Take and Attach a Receipt to an Expense Item
 |Brief description:| Claimant can add a photograph of a receipt to an editable expense item.
 |Triggering event:| User click on add photo button.
-|Actors:|Claimant
+|Actors:|User, Author
 |Preconditions:|  Claimant has claim an expense or claiming an expense.
 |Postconditions:|  An photograph of areceipt is added to an expense.
 Basic Flow:|1. derp2
@@ -241,7 +242,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:|View Receipt for a Expense Item
 |Brief description:| Claimant can view the picture that attached to the expense.
 |Triggering event:| User click on "see attach" button.
-|Actors:|Claimant
+|Actors:|User, Author
 |Preconditions:| Claimant has added a picture to an expense.
 |Postconditions:|The picture added to this expense will show after claimant click "see attach" button.
 Basic Flow:|1. derp2
@@ -258,7 +259,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:|Edit Receipt for a Expense Item
 |Brief description:| Claimant can edit the picture add to the expense.
 |Triggering event:| when editing an expense click on "delete attach" button.
-|Actors:|Claimant
+|Actors:|User, Author
 |Preconditions:| Claimant had added a picture to an expense.
 |Postconditions:| The picture added to this expense will delete after claimant click "delete attach" button.
 Basic Flow:|1. derp2
@@ -275,7 +276,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Use case name:| Receipt Image File under 65536 bytes
 |Brief description:| The size of the picture that attached to the expense need to be under 65536 bytes.
 |Triggering event:| when adding a picture.
-|Actors:|Claimant
+|Actors:|User, Author
 |Preconditions:| Claimant has a picture to add to an expense.
 |Postconditions:| If the picture is bigger that 65536 bytes it will not be added and show that"the size of the imagine is too big".
 Basic Flow:|1. derp2
@@ -303,7 +304,7 @@ Basic Flow:|1. User starts at the main page
 ||3. Goes to the claim summary page
 ||4. User presses the submit button on the bottom
 ||5. Return to the main page and the selected claim shows that the claim status is submitted
-Exception:|1. Warning if claimant submits an incomplete expense claim.
+Exception:|1. Visual warning if claimant submits an incomplete expense claim
 ||1.1. Goes to the edit expense claim page
 Test Descriptions:|create a expense claim
 ||try to submit an incomplete expense claim and check to see if it is allowed
@@ -316,7 +317,7 @@ Test Source:|
 |UC7.2|     |
 |---|---|
 |User Case Name:|Returned Expense Claim
-|Related User Stories:| [US07.03.01](user-stories#us070301)
+|Related User Stories:| [US07.03.01](user-stories#us070301); [US07.05.01](user-stories#us070501)
 |Brief description:|Returns a submitted expense claim that was not approved
 |Triggering event:|When the approver does not approve of the submitted claim
 |Actors:|claimant
@@ -326,6 +327,7 @@ Basic Flow:|1. User starts at the main page
 ||2. User selects a expense claim and submits it
 ||3. Approver does not approve it and returns it
 ||4. The returned expense claim shows on the main page with the status returned
+||5. The user can check the approver's name and their comments by checking the claim summary page
 Exception:|1. No submitted claims
 ||1.1. Goes to the claim list page
 Test Descriptions:|Create a expense claim and submit it
@@ -335,13 +337,35 @@ Test Source:|
 
 
 
+|UC7.3|     |
+|---|---|
+|User Case Name:|Approved Expense Claims
+|Related User Stories:| [US07.04.01](user-stories#us070401); [US07.05.01](user-stories#us070501)
+|Brief description:|Change the status of an approved expense claim to approved
+|Triggering event:|When the approver approves a submitted expense list
+|Actors:|claimant
+|Precondition:|A submitted claim
+|Postcondition:|The claim is approved and shows the status approved
+Basic Flow:|1. User starts at the main page
+||2. User selects a expense claim and submits it
+||3. Approver approves of the submitted claim
+||4. The claim shows the status approved on the main page
+||5. The user can check the approver's name and their comments by checking the claim summary page
+Exception:|1. No submitted claims
+||1.1. Goes to the claim list page
+Test Descriptions:|Create a expense claim and submit it
+||Change the status of the submitted expense claim to approved. Return the status and check if it is approved
+||try to edit the claim and see if it allows the user to do it
+Test Source:|
+
+
 
 |US09.01.01 |    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
 |Brief description:| Claimant can edit or add expense claims and items while not connected to a Internet and push application and expense information online once get connectivity.
 |Triggering event:| while offline, the expense can be edit but not pushed. Once it goes online, all edited expense will be push
-|Actors:|Claimant
+|Actors:|User, Author
 |Preconditions:| No Internet access.
 |Postconditions:| Claimant can add and edit expense claim and items.
 Basic Flow:|1. derp2
