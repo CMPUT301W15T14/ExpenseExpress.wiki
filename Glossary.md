@@ -6,13 +6,19 @@ Someone who evaluates **Expense Claims** completed by **Claimants**, comments on
 # C
 
 ### Claim
-See **Expense Claim**
+A request for reimbursement for work-related travel costs, written by a **Claimant** for an **Approver**.
+An Expense Claim has:
+- A list of **Expense Items**
+- A list of destinations with an optional associated reason for each destination
+- A date range of travel
+- A tally for each currency involved
+
 
 ### Claimant
-Someone who completes **Expense Claim(s)** and uploads them to an **Approver**.
+Someone who seeks reimbursement for work-related travel costs by filling out **Expense Claim(s)** and uploading them to an **Approver**.
 
 ### Claim Item
-(see [**Expense Claim**](#expense_claim))
+(see [**Claim**](#claim))
 
 # E
 
@@ -22,13 +28,8 @@ Someone who completes **Expense Claim(s)** and uploads them to an **Approver**.
 
 
 ###  Expense Claim
-(also known as **Claim**, **Claim Item**)
-A 
-An Expense Claim has:
-- A list of **Expense Items**
-- A list of destinations with an optional associated reason for each destination
-- A date range of travel
-- A tally for each currency involved
+(see [**Claim**](#claim))
+
 
 
 ### Expense Item
