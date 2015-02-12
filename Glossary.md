@@ -5,7 +5,7 @@ Someone who evaluates **Expense Claims** completed by **Claimants**, comments on
 # 
 
 ### Approved
-A **Claim**'s status after an **Approver** has accepted a **Submitted** claim.
+A **Claims** status after an **Approver** has accepted a **Submitted** claim.
 (See [**Claim Status**](#claim-status))
 
 # C
@@ -92,7 +92,7 @@ An Expense has the following:
 
 # I
 ### In Progress
-A **Claim**'s status that is currently being worked on/edited by a **Claimant**.
+A **Claims** status that is currently being worked on/edited by a **Claimant**.
 (See [**Claim Status**](#claim-status))
 
 # P
@@ -103,11 +103,11 @@ Upload the **Claims** (with their corresponding **Expenses** from the app to the
 
 # S
 ### Submitted
-A **Claim**'s status after a **Claimant** has **Push**ed a claim from the app to the server for further approval.
+A **Claims** status after a **Claimant** has **Pushed** a claim from the app to the server for further approval.
 (See [**Claim Status**](#claim-status))
 
 # R
 ### Returned
-A **Claim**'s status after an **Approver** has rejected a **Submitted** claim.
+A **Claims** status after an **Approver** has rejected a **Submitted** claim.
 (See [**Claim Status**](#claim-status))
 
