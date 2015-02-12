@@ -204,6 +204,23 @@ Exception:|1. Status is not _In Progess_ or _Returned_.
 Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
 Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
 
+|US5.1 |    |
+|---|---|
+|Use case name:|List Expense Items
+|Brief description:| Claimant can list all the expense items for a expense claim.
+|Triggering event:| Claimant selects the expense that had been claimed.
+|Actors:|User, Author
+|Preconditions:| Claimant has to add expenses first.The expenses will show in order of entry.
+|Postconditions:| List all the expenses details(category, the textual description, amount spent, unit of currency) on the date picked by the claimant.show wheather thiere is A photographic receipt added into the list and also indicates the claim status(complete or incomplete).
+Basic Flow:|1. derp2
+||2. derp2
+||3. derp3
+Exception:|2. derpEP1
+||2. derpEP2
+Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.check if they are in expense list(should be 3) . <br> 3.check if the 3 expense Claims are not empty and including all the details. <be> 4. if any information is missing, show status as incomplete otherwise it will show compelete.
+|
+Test Source |[LINK](https://github.com/CMPUT301W15T14) 
+
 
 
 |UC7.1|     |
