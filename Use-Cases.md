@@ -66,7 +66,7 @@ Test Source |[LINK](LINK)
 |UC4.4|    |
 |---|---|
 |Use case name:| Flag an Expense Item with an Incompleteness Indicator
-|Related User Story: [US04.04.01](user-stories#us040401)
+|Related User Story:| [US04.04.01](user-stories#us040401)
 |Brief description:| An expense item is flaggable as incomplete which can be undone by the Actor. The completeness of the item fields do no affect this ability.
 |Triggering event:| Actor wants to indicate an expense item as incomplete regardless of the completeness of its fields.
 |Actors:| User, Author
