@@ -81,3 +81,22 @@ Exception:|1.
 Test Description| Test description
 ||Test action description
 Test Source |[LINK](LINK) 
+
+As a claimant, I want to view an expense item and its details.
+
+|UC4.5|    |
+|---|---|
+|Use case name:| View Expense Item and its Details
+|Related User Stories:| [US04.05.01](user-stories#us040501)
+|Brief description:| From a list of expense items inside a particular expense claim, an expense item is selected and its details given to the user.
+|Triggering event:| User wants to view an expense item and its details.
+|Actors:| User, Author
+|Preconditions:| An expense item has been initialized already
+|Postconditions:| Nothing has changed in the data models
+Basic Flow:|1. User selects an expense item
+||2. App delivers its details
+Exception:|1. 
+||2. 
+Test Description| Test description
+||Test action description
+Test Source |[LINK](LINK) 
