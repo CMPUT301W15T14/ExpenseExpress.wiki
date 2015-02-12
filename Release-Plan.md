@@ -4,7 +4,7 @@
 
   5 out of 6
 
- - [US01.01.01 Record name, Start Date and End Date](use-cases#uc21)
+ ### - [US01.01.01 Record name, Start Date and End Date](use-cases#uc21)
 
  - [US01.02.01 Record Destinations and Associated Reasons](use-cases#uc21)
 
