@@ -28,8 +28,10 @@ A request for reimbursement for work-related travel costs, written by a **Claima
 A Claim has:
 - A list of **Expense Items**
 - A list of destinations with an optional associated reason for each destination
-- A date range of travel
+- A starting date for travel
 - A tally for each **Curency** involved
+
+(This is specified by [User Story 02.02.01](User-Stories#us020101))
 
 ### Claim Item
 (See [**Claim**](#claim))
@@ -66,6 +68,8 @@ An Expense has the following:
 - The cost amount with a specified **Currency**
 - A description
 - An optional photographed receipt
+
+(This is specified by [User Story 04.01.01](User-Stories#us040101))
 
 
 ###  Expense Claim
