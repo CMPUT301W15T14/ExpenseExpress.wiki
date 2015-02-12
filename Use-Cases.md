@@ -360,6 +360,72 @@ Test Source:|
 
 
 
+|UC 8.1|    |
+|---|---|
+|Use case name:| List Expense Claims for Approver
+Related User Stories:| [US08.01.01](user-stories#us080101)
+|| [US08.02.01](user-stories#us080201)
+|Brief description:| Allow the Approver to view all submitted(claim status as submitted) expense claims ordered by starting date of travel, and in order from most recent to oldest. The list will include information regarding each claims starting date of travel, destination(s) of travel, claim status, total currency amounts, the claimants name, and also any approver name.
+|Triggering event:| Approver wants to view a list of submitted expense claims.
+|Actors:| Approver(User)
+|Preconditions:| A claim must exist.
+|Postconditions:| System must display a list of ordered expense claims.
+Basic Flow:|1. User opens the application.
+||2. System loads list of all claims related to user.
+||3. System displays claims, ordered by start date, and newest to oldest.
+Exception:|1. "Claim does not exist"
+||2.1 System warns user of unavailable claims. 
+Test Description| Test visibility of the claim list.
+|| Test updating of the claims list.
+|| Test the proper ordering of claims in the list.
+Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+
+
+
+|UC 8.2|    |
+|---|---|
+|Use case name:| Expense Claim Summary for Approver
+Related User Stories:| [US08.03.01](user-stories#us080301)
+|Brief description:| Allow the Approver to view the summary of a submitted expense claim.
+|Triggering event:| Approver wants to view a submitted expense claim.
+|Actors:| Approver(User)
+|Preconditions:| Claimant must submit a claim for further approval.
+|Postconditions:| System must display the summary of the desired expense claim.
+Basic Flow:|1. User invokes UC 8.1
+||2. User selects an expense claim from the list.
+||3. User selects option to view summary.
+||4. System loads information related to the claim.
+||5. System displays all details of the selected claim. 
+Exception:|1. ....
+Test Description| ....
+|| ....
+|| ....
+Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+
+
+
+|UC 8.3|    |
+|---|---|
+|Use case name:| List Expenses of Claim for Approver
+Related User Stories:| [US08.04.01](user-stories#us080401)
+|Brief description:| Allow the Approver to view a list of all expenses related to claim, ordered by entry. The list will include information regarding each expenses date of occurence, the category, the textual decription, amount spent, unit of currency, and an indication of photographic receipt.
+|Triggering event:| Approver wants to view all expenses related to a specific claim.
+|Actors:| Approver(User)
+|Preconditions:| Claimant must submit a claim for further approval.
+|Postconditions:| System must display a list of ordered expenses.
+Basic Flow:|1. User invokes UC 8.1
+||2. User selects an expense claim from the list.
+||3. User selects option to view related expenses.
+||4. System loads related expenses.
+||5. System displays displays expenses, ordered by entry.
+Exception:|1. ....
+Test Description| ....
+|| ....
+|| ....
+Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+
+
+
 |US09.01.01 |    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
