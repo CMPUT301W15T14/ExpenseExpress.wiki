@@ -1,6 +1,7 @@
+# User Stories for ExpenseExpress
 (From eClass: https://eclass.srv.ualberta.ca/mod/page/view.php?id=1356643)
 
-# User's Problem Description
+## User's Problem Description
 
 We want a mobile application for travel expense tracking and approval.
 
