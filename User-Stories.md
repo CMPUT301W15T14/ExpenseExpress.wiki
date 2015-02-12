@@ -46,7 +46,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ## Expense Claims / Tags
 
-### US03.01.01 updated 2015-02-09
+### US03.01.01
 As a claimant, I want to give an expense claim one zero or more alphanumeric tags, so that claims can be organized by me into groups.
 
 ### US03.02.01
