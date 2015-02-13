@@ -2,12 +2,12 @@
 
 |UC1.1|    |
 |---|---|
-|Use case name:| 
+|Use case name:| Create Expense Claim
 Related User Stories:| [US01.01.01](user-stories#us010101)
 || [US01.02.01](user-stories#us010201)
-|Brief description:| 
-|Triggering event:| 
-|Actors:| 
+|Brief description:| Allow the claimant to create a new expense claim. The claim must include the claimants name, a starting and ending date of travel, locations of travel, and reasons for travel.
+|Triggering event:| Claimant wants to create a new Expense Claim.
+|Actors:| Claimant(User)
 |Preconditions:| 
 |Postconditions:| 
 Basic Flow:|1. 
