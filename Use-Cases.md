@@ -214,7 +214,7 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 Basic Flow:|1. Claimant click on a claim in claimlist.
 ||2. If there are expense items exist, show their datails by the order of entry.
 Exception:|1. No expense items in the claimed date range.
-Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.check if they are in expense list(should be 3) . <br> 3.check if the 3 expense Claims are not empty and including all the details. <be> 4. if any information is missing, show status as incomplete otherwise it will show compelete.
+Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.provide a date range for a claim. <br> 3.check which of those expenses are in that date range <be> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. if any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -226,11 +226,9 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Actors:|Claimant
 |Preconditions:|  Claimant has claim an expense or claiming an expense.
 |Postconditions:|  An photograph of areceipt is added to an expense.
-Basic Flow:|1. derp2
-||2. derp2
-||3. derp3
-Exception:|2. derpEP1
-||2. derpEP2
+Basic Flow:|1. when adding or editing an expense, click "add receipt" on menu.
+||2. shows 2 options:1, take a photo. 2,choose from album.
+Exception:|1. No camera detected.
 Test Description| 1.during the process of claiming an expense, there is an add photo button <br> 2. click that button turns out 2 options 1.picture a photo 2. choose a picture from your phone. <br> 3. picture or choose a picture and add it into the expense.<br> 4.open the expense in the expense list to see if there is a picture. <br> 5. click edit on the expense and change another picture.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
