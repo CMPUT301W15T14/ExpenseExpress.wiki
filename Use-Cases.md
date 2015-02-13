@@ -310,7 +310,7 @@ Test Descriptions:|create a expense claim
 ||try to submit an incomplete expense claim and check to see if it is allowed
 ||complete the expense claim and submit it. Return the status to check to see if it is submitted
 ||try to edit the claim and see if it allows the user to do it
-Test Source:|
+Test Source:|[SubmitClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/SubmitClaimTest.java)
 
 
 
@@ -333,7 +333,7 @@ Exception:|1. No submitted claims
 Test Descriptions:|Create a expense claim and submit it
 ||Return the expense claim and change its status to returned. Return the status and see if it is the status returned
 ||Attempt to edit the expense claim and then return the expense claim to see if it has changed
-Test Source:|
+Test Source:|[ReturnClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ReturnClaimTest.java)
 
 
 
