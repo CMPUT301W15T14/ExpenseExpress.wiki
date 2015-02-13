@@ -270,7 +270,7 @@ Basic Flow:|1. when editing an expense click on "delete receipt" button.
 Exception:|2. No photo receipt.
 Test Description| 1. Click "delete receipt" button, it shows a message "receipt has been deleted".The photo will not be shown. 
 |
-Test Source |[LINK](https://github.com/CMPUT301W15T14) 
+Test Source |[EditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/EditExpenseTest.java) 
 
 
 
