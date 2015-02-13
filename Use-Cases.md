@@ -426,6 +426,54 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 
 
 
+|UC 8.4|    |
+|---|---|
+|Use case name:| View Attached Receipt for Approver
+Related User Stories:| [US08.05.01](user-stories#us080501)
+|Brief description:| Allow the Approver to view the photographic receipt attached to an expense.
+|Triggering event:| Approver wants to view an attached receipt.
+|Actors:| [Approver](Glossary#approver)(User)
+|Preconditions:| An expense must have an attached receipt(indicator displayed from UC 8.3)
+|Postconditions:| System must display the attached photographic receipt.
+Basic Flow:|1. User invokes UC 8.3
+||2. User selects an expense from the list.
+||3. User selects the option to view the attached photographic receipt.
+||4. System loads the receipt.
+||5/ System displays the receipt.
+Exception:|1. ....
+Test Description| ....
+|| ....
+|| ....
+Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+
+
+
+|UC 8.5|    |
+|---|---|
+|Use case name:| Approve/Return Claim
+Related User Stories:| [US08.06.01](user-stories#us080601)
+|| [US08.07.01](user-stories#us080701)
+|| [US08.08.01](user-stories#us080801)
+|Brief description:| Allow the Approver to add a comment to an expense claim and to [Approve](Glossary#approved)/[Return](Glossary#returned) the claim.
+|Triggering event:| Approver wants to Approve/Return an expense claim while adding additional comments.
+|Actors:| [Approver](Glossary#approver)(User)
+|Preconditions:| Claim must be [Submitted](Glossary#submitted).
+|Postconditions:| Claim will be Approved/Returned to the Claimant.
+Basic Flow:|1. User invokes UC 8.1
+||2. User selects an expense claim from the list.
+||3. User selects the option to approve/return the claim.
+||4. System initiates a dialog text box in order to attach comments.
+||5. User requests to save and complete transaction.
+||6. System saves comments and claims new status.
+||7. System returns claim to Claimant/Accountant.
+Exception:|1. ....
+Test Description| ....
+|| ....
+|| ....
+Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+
+
+
 |US09.01.01 |    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
