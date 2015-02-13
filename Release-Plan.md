@@ -90,6 +90,7 @@ The major user stories and use cases to be completed by project part 4
 (Use case 7.3)
 
   - [US07.05.01 View Name of the Approver and Comments on a Approved Claim](user-stories#us070501)
+
 (Use case 7.2, 7.3)
  
 
