@@ -445,11 +445,10 @@ Basic Flow:|1. User invokes UC 8.1
 ||5. User requests to save and complete transaction.
 ||6. System saves comments and claims new status.
 ||7. System returns claim to Claimant/Accountant.
-Exception:|1. ....
-Test Description| ....
-|| ....
-|| ....
-Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+Test Description| Test whether claim updates.
+|| Test whether Approvers claim list updates properly.
+|| Check attached comments.
+Test Source |[ApproveReturnClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ApproveReturnClaimTest.java) 
 
 
 
