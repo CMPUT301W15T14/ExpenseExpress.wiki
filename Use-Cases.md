@@ -82,7 +82,7 @@ Basic Flow:|1. User starts at the main page
 Exception:|1. "tag does not exist"
 ||1.1 System initiates user manage tags
 Test Descriptions:|Add a tag into a arraylist called tags. Using that tag return all expense claims with the same tag in its tag list.
-Test Source:|
+Test Source:|[FilterByTagsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/FilterByTagsTest.java)
 
 
 
