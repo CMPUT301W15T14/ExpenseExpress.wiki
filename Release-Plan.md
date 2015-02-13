@@ -89,8 +89,7 @@ The major user stories and use cases to be completed by project part 4
   - [US07.04.01 Approved Expense Claims](user-stories#us070401)
 (Use case 7.3)
 
-  - [US07.05.01 View Name of the Approver and Comments on a Approved Claim](user-stories#us070501)
-
+  - [US07.05.01 View Name of the Approver and their comments](user-stories#us070501)
 (Use case 7.2, 7.3)
  
 
