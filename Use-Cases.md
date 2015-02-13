@@ -216,7 +216,7 @@ Basic Flow:|1. Claimant click on a claim in claimlist.
 Exception:|1. No expense items in the claimed date range.
 Test Description| 1. Provide some of expenses with different dates <br> 2.Provide a date range for a claim. <br> 3.Check which of those expenses are in that date range <br> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. If any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
 |
-Test Source |[LINK](https://github.com/CMPUT301W15T14) 
+Test Source |[ListExpenseItemTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseItemsTest.java) 
 
 |US6.1.1 |    |
 |---|---|
