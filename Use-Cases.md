@@ -365,7 +365,7 @@ Test Source:|[ApprovedClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpres
 |Use case name:| List Expense Claims for Approver
 Related User Stories:| [US08.01.01](user-stories#us080101)
 || [US08.02.01](user-stories#us080201)
-|Brief description:| Allow the Approver to view all [Submitted](Glossary#submitted)(User) expense claims ordered by starting date of travel, and in order from most recent to oldest. The list will include information regarding each claims starting date of travel, destination(s) of travel, claim status, total currency amounts, the claimants name, and also any approver name.
+|Brief description:| Allow the Approver to view all [Submitted](Glossary#submitted) expense claims ordered by starting date of travel, and in order from most recent to oldest. The list will include information regarding each claims starting date of travel, destination(s) of travel, claim status, total currency amounts, the claimants name, and also any approver name.
 |Triggering event:| Approver wants to view a list of submitted expense claims.
 |Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| A claim must exist.
