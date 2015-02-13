@@ -74,6 +74,23 @@ The major user stories and use cases to be completed by project part 4
 
   - [US05.01.01 List Expense Items](user-stories#us050101)
 (Use case 5.1)
+
+**Expense Claims / Statuses**
+
+  - [US07.01.01 Submit a Claim for Approval](user-stories#us070101)
+(Use case 7.1)
+
+  - [US07.02.01 Visual Warning if there is Missing Values on the Expense Items](user-stories#us070201)
+(Use case 7.1)
+
+  - [US07.03.01 Returned Expense Claim](user-stories#us070301)
+(Use case 7.2)
+
+  - [US07.04.01 Approved Expense Claims](user-stories#us070401)
+(Use case 7.3)
+
+  - [US07.05.01 View Name of the Approver and Comments on a Approved Claim](user-stories#us070501)
+(Use case 7.2, 7.3)
  
 
 ### **Project Part 5**
@@ -92,3 +109,25 @@ User stories and use cases to be done later in project part 5
   - [US06.03.01 Edit Receipt for a Expense Item](user-stories#us060301)
 
   - [US06.04.01 Receipt Image File under 65536 bytes](user-stories#us060401)
+
+**Expense Claims / Approval**
+
+  - [US08.01.01 View a list Expense Claims that was Submitted for Approval](user-stories#us080101)
+
+  - [US08.02.01 Sort Submitted Expense Claims by Date, Oldest to Recent](user-stories#us080201)
+
+  - [US08.03.01 View Details of Submitted Expense Claims](user-stories#us080301)
+
+  - [US08.04.01 List Expense Items for a Submitted Claim](user-stories#us080401)
+
+  - [US08.05.01 View Receipt for a Expense Item for an Approver](user-stories#us080501)
+
+  - [US08.06.01 Add Comments to a Submitted Expense Claim](user-stories#us080601)
+
+  - [[US08.07.01 Return Submitted Claim as not Approved](user-stories#us080701)
+
+  - [US08.08.01 Approve a Submitted Expense Claim](user-stories#us080801)
+
+**Expense Claims / Offline**
+
+  - [US09.01.01 Offline Work on Expense Claims](user-stories#us090101)
