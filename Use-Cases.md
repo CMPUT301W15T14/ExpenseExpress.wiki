@@ -39,7 +39,7 @@ Basic Flow:|1. The user starts at maim page that shows a list of expense items
 Exception:|1. "Claim does not exist"
 ||1.1 System initiates user to create a new claim.
 Test Descriptions:|Add tags into the tag list in the claim model class and then return the list to see if the tags were added properly.
-Test Source:|
+Test Source:|[GiveTagsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/GiveTagsTest.java)
 
 
 
