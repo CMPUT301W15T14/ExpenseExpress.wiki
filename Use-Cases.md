@@ -356,7 +356,7 @@ Exception:|1. No submitted claims
 Test Descriptions:|Create a expense claim and submit it
 ||Change the status of the submitted expense claim to approved. Return the status and check if it is approved
 ||try to edit the claim and see if it allows the user to do it
-Test Source:|
+Test Source:|[ApprovedClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ApproveClaimTest.java)
 
 
 
