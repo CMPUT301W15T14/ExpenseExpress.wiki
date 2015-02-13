@@ -18,7 +18,7 @@ Exception:|1. "Claim does not exist"
 Test Description| Test visibility of the claim list.
 || Test adding/removing claims to the list.
 || Test the proper ordering of claims in the list.
-Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+Test Source |[ListExpenseClaimsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseClaimsTest.java) 
 
 
 
@@ -369,7 +369,7 @@ Exception:|1. "Claim does not exist"
 Test Description| Test visibility of the claim list.
 || Test updating of the claims list.
 || Test the proper ordering of claims in the list.
-Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+Test Source |[ListExpenseClaimsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseClaimsTest.java) 
 
 
 
