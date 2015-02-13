@@ -388,7 +388,7 @@ Basic Flow:|1. User invokes UC 8.1
 ||4. System loads information related to the claim.
 ||5. System displays all details of the selected claim. 
 Test Description| Check information contained within summary activity.
-Test Source |[ClaimSummaryTest](https://github.com/CMPUT301W15T14) 
+Test Source |[ClaimSummaryTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimSummaryTest.java) 
 
 
 
