@@ -220,7 +220,7 @@ Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,J
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
-|US06.01.01 |    |
+|US6.1.1 |    |
 |---|---|
 |Use case name:|Take and Attach a Receipt to an Expense Item
 |Brief description:| Claimant can add a photograph of a receipt to an editable expense item.
@@ -237,7 +237,7 @@ Test Description| 1.during the process of claiming an expense, there is an add p
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
-|US06.02.01 |    |
+|US6.2.1 |    |
 |---|---|
 |Use case name:|View Receipt for a Expense Item
 |Brief description:| Claimant can view the picture that attached to the expense.
@@ -254,7 +254,7 @@ Test Description| 1.prepare a completed expense with picture <br> 2. click "see 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
-|US06.03.01 |    |
+|US6.3.1 |    |
 |---|---|
 |Use case name:|Edit Receipt for a Expense Item
 |Brief description:| Claimant can edit the picture add to the expense.
@@ -271,7 +271,7 @@ Test Description| 1.prepare a completed expense with picture <br> 2. click "dele
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
-|US06.04.01 |    |
+|US6.4.1 |    |
 |---|---|
 |Use case name:| Receipt Image File under 65536 bytes
 |Brief description:| The size of the picture that attached to the expense need to be under 65536 bytes.
@@ -474,7 +474,7 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 
 
 
-|US09.01.01 |    |
+|US9.1.1 |    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
 |Brief description:| Claimant can edit or add expense claims and items while not connected to a Internet and push application and expense information online once get connectivity.
