@@ -448,7 +448,7 @@ Basic Flow:|1. User invokes UC 8.1
 Test Description| Test whether claim updates.
 || Test whether Approvers claim list updates properly.
 || Check attached comments.
-Test Source |[ApproveReturnClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ApproveReturnClaimTest.java) 
+Test Source |[ApproveClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ApproveClaimTest.java) 
 
 
 
