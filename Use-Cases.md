@@ -19,7 +19,7 @@ Test Source |ClaimDataInputTest.java + ClaimDestinationTest.java
 
 
 
-|UC1.2|    |
+|UC1.3|    |
 |---|---|
 |Use case name:|View Expense Claim and its Details 
 Related User Stories:| [US01.03.01](user-stories#us010301)
@@ -27,20 +27,42 @@ Related User Stories:| [US01.03.01](user-stories#us010301)
 |Triggering event:|When the claimant selects an expense claim 
 |Actors:|claimant
 |Preconditions:|There is an existing expense claim 
-|Postconditions:|Goes to a screen that shows the claim's details 
+|Postconditions:|data is outputted to screen in view
 Basic Flow:|1. Claimant start at the main screen
 ||2. Claimant selects an expense claim
 ||3. Goes to the summary screen containing the claim's details  
 |Exception:|N/A 
-|Test Source:|N/A
+|Test Description| Tests to see if claim data is output and is same as input
+|Test Source:|ClaimViewTest.java
 
 
 
-|UC1.3|    |
+|UC1.4|    |
+|---|---|
+|Use case name:| Edit expense claim
+Related User Stories:| [US01.02.01](user-stories#us010201)
+|| [US01.05.01](user-stories#us010501)
+|Brief description:| User can access claim edit screen from edit button
+ only when allowed to do so.
+|Triggering event:| User wants to edit claim
+|Actors:| Claiment(User)
+|Preconditions:|1. User presses "Edit Claim Button"
+||2. claim exists
+||3. Claim is editable
+|Postconditions:| User presses "Finish Editing Claim" button
+|Basic Flow:|1. User presses "Edit Claim Button
+||2. User inputs data, replacing old data
+||3. User presses "Finish Editing Claim" button
+|Exception:|1. Data input(s) left blank
+Test Description| Test presses button so see if it works. It should only work if claim is editable
+Test Source |PressEditButtonTest
+
+
+
+|UC1.5|    |
 |---|---|
 |Use case name:| 
 Related User Stories:| [US01.02.01](user-stories#us010201)
-|| [US01.04.01](user-stories#us010501)
 || [US01.04.01](user-stories#us010501)
 |Brief description:| 
 |Triggering event:| 
@@ -54,8 +76,7 @@ Test Description|
 Test Source |[DERP]
 
 
-
-|UC1.4|    |
+|UC1.6|    |
 |---|---|
 |Use case name:| 
 Related User Stories:| [US01.06.01](user-stories#us010601)
