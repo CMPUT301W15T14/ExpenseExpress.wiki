@@ -113,7 +113,7 @@ Test Source |[AddInializeRemoveMultipleExpensesTest.java](https://github.com/CMP
 
 
 
-|UC 4.2|    |
+|UC4.2|    |
 |---|---|
 |Use case name:| Expense Category
 |Related User Stories| [US04.02.01](user-stories#us040201) (Category); [US04.06.01](user-stories#us040601) (Editing fields in general)
@@ -203,9 +203,10 @@ Exception:|1. Status is not _In Progess_ or _Returned_.
 Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
 Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
 
-|US5.1 |    |
+|UC5.1|    |
 |---|---|
 |Use case name:|List Expense Items
+|Related User Stories:| [US05.01.01](user-stories#us050101)
 |Brief description:| Claimant can list all the expense items for a expense claim.
 |Triggering event:| Claimant selects the expense that had been claimed.
 |Actors:|Claimant
@@ -218,25 +219,27 @@ Test Description| 1. Provide some of expenses with different dates <br> 2.Provid
 |
 Test Source |[ListExpenseItemTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseItemsTest.java) 
 
-|US6.1.1 |    |
+|UC6.1|    |
 |---|---|
-|Use case name:|Take and Attach a Receipt to an Expense Item
+|Use case name:|Take and Attach a Receipt under 65536 bytes to an Expense Item
+|Related User Stories:| [US06.01.01](user-stories#us060101)(Take and Attach); [US06.01.01](user-stories#us060401)(Receipt under 65536) 
 |Brief description:| Claimant can add a photograph of a receipt to an editable expense item.
 |Triggering event:| User click on add photo button.
 |Actors:|Claimant
 |Preconditions:|  Claimant has claim an expense or claiming an expense.
-|Postconditions:|  An photograph of areceipt is added to an expense.
+|Postconditions:|  An photograph of a receipt is added to an expense.
 Basic Flow:|1. When adding or editing an expense, click "add receipt" on menu.
 ||2. It will show 2 options:1, take a photo. 2,choose from album.
-Exception:|1. No camera detected.
+Exception:|1. No camera detected or Receipt over 65536 bytes
 ||2. No photo in album.
 Test Description| 1.Take or choose a photo and add it to an expense. 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
-|US6.2.1 |    |
+|UC6.2|    |
 |---|---|
 |Use case name:|View Receipt for an Expense Item
+|Related User Stories:| [US06.02.01](user-stories#us060201)
 |Brief description:| Claimant can view the picture that attached to the expense.
 |Triggering event:| User click on "see receipt" button.
 |Actors:|Claimant
@@ -250,32 +253,18 @@ Test Description| 1. Click on photo receipt will zoom in it. <br> 3. Click on ag
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
-|US6.3.1 |    |
+|UC6.3|    |
 |---|---|
 |Use case name:|Edit Receipt for a Expense Item
+|Related User Stories:| [US06.03.01](user-stories#us060301)
 |Brief description:| Claimant can edit the picture add to the expense.
-|Triggering event:| when claimnat wants to delete receipt photo.
+|Triggering event:| when claimant wants to delete receipt photo.
 |Actors:|Claimant
 |Preconditions:| Claimant had added a picture to an expense.
 |Postconditions:| The picture added to this expense will delete after claimant click "delete receipt" button.
 Basic Flow:|1. when editing an expense click on "delete receipt" button.
 Exception:|2. No photo receipt.
 Test Description| 1. Click "delete receipt" button, it shows a message "receipt has been deleted".The photo will not be shown. 
-|
-Test Source |[LINK](https://github.com/CMPUT301W15T14) 
-
-|US6.4.1 |    |
-|---|---|
-|Use case name:| Receipt Image File under 65536 bytes
-|Brief description:| The size of the picture that attached to the expense need to be under 65536 bytes.
-|Triggering event:| Claimant wants to add a picture.
-|Actors:|Claimant
-|Preconditions:| Claimant has to add a picture to an expense.
-|Postconditions:| If the picture is bigger that 65536 bytes it will not be added and show that"the size of the imagine is too big".
-Basic Flow:|1. Click "add photo" button.
-||2. Take or choose a photo, but size is greater than 65536 bytes.
-Exception:|2. Size is under 65536 bytes.
-Test Description|  1. Click "add receipt" button ,add a picutre <br> 2. It should show the massage "the size of the imagine is oversized" if the size is greater than 65536 bytes. Otherwise, the photo will be added.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -463,9 +452,10 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 
 
 
-|US9.1.1 |    |
+|UC9.1|    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
+Related User Stories:| [US09.01.01](user-stories#us090101)
 |Brief description:| Claimant can edit or add expense claims and items while not connected to a Internet and push application and expense information online once get connectivity.
 |Triggering event:| while offline, the expense can be edit but not pushed. Once it goes online, all edited expense will be pushed up to date.
 |Actors:|Claimant
