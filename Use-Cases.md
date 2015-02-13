@@ -214,7 +214,7 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 Basic Flow:|1. Claimant click on a claim in claimlist.
 ||2. If there are expense items exist, show their datails by the order of entry.
 Exception:|1. No expense items in the claimed date range.
-Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.provide a date range for a claim. <br> 3.check which of those expenses are in that date range <br> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. if any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
+Test Description| 1. Provide some of expenses with different dates <br> 2.Provide a date range for a claim. <br> 3.Check which of those expenses are in that date range <br> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. If any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -226,11 +226,11 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Actors:|Claimant
 |Preconditions:|  Claimant has claim an expense or claiming an expense.
 |Postconditions:|  An photograph of areceipt is added to an expense.
-Basic Flow:|1. when adding or editing an expense, click "add receipt" on menu.
-||2. shows 2 options:1, take a photo. 2,choose from album.
+Basic Flow:|1. When adding or editing an expense, click "add receipt" on menu.
+||2. It will show 2 options:1, take a photo. 2,choose from album.
 Exception:|1. No camera detected.
 ||2. No photo in album.
-Test Description| 1.take or choose a photo and add it to an expense. 
+Test Description| 1.Take or choose a photo and add it to an expense. 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -246,7 +246,7 @@ Basic Flow:|1. When viewing an expense item,if there is a photo receipt exist.
 ||2. Click on the photo to zoom in and view it.
 ||3. Click again it will zoom out and go back to the expense view page.
 Exception:|1. No photo exist in the expense.
-Test Description| 1.prepare a completed expense with photo receipt <br> 2. click on photo receipt will zoom in it. <br> 3. click on again it will zoom out.
+Test Description| 1.Prepare a completed expense with photo receipt <br> 2. Click on photo receipt will zoom in it. <br> 3. Click on again it will zoom out.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -260,7 +260,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Postconditions:| The picture added to this expense will delete after claimant click "delete receipt" button.
 Basic Flow:|1. when editing an expense click on "delete receipt" button.
 Exception:|2. No photo receipt.
-Test Description| 1.prepare an expense with picture <br> 2. click "delete receipt" button, it shows a message "receipt has been deleted" <br> 3. the receipt gone.
+Test Description| 1.Prepare an expense with picture <br> 2. Click "delete receipt" button, it shows a message "receipt has been deleted".The photo will not be shown. 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -274,7 +274,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Postconditions:| If the picture is bigger that 65536 bytes it will not be added and show that"the size of the imagine is too big".
 Basic Flow:|1. Click "add photo" button.
 ||2. Take or choose a photo, but size is greater than 65536 bytes.
-Exception:|2. Szie is under 65536 bytes.
+Exception:|2. Size is under 65536 bytes.
 Test Description|  1. Click "add receipt" button ,add a picutre <br> 2. It should show the massage "the size of the imagine is oversized" if the size is greater than 65536 bytes. Otherwise, the photo will be added.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
@@ -469,7 +469,7 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 |---|---|
 |Use case name:| Offline Work on Expense Claims
 |Brief description:| Claimant can edit or add expense claims and items while not connected to a Internet and push application and expense information online once get connectivity.
-|Triggering event:| while offline, the expense can be edit but not pushed. Once it goes online, all edited expense will be push
+|Triggering event:| while offline, the expense can be edit but not pushed. Once it goes online, all edited expense will be pushed up to date.
 |Actors:|Claimant
 |Preconditions:| No Internet access.
 |Postconditions:| Claimant can add and edit expense claim and items.
