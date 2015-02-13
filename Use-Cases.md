@@ -62,7 +62,7 @@ Basic Flow:|1. User starts at the main page
 Test Descriptions:|Add a tag into a arraylist called tags and return that tag to see if it was added properly
 ||Rename that tag and return it again to see if it was renamed
 ||Delete that tag and check if the list is empty or not
-Test Source:|
+Test Source:|[ManageTagsTest] (https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ManageTagsTest.java)
 
 
 
