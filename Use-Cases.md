@@ -41,7 +41,8 @@ Basic Flow:|1. Claimant start at the main screen
 |---|---|
 |Use case name:| Edit expense claim
 Related User Stories:| [US01.02.01](user-stories#us010201)
-|| [US01.05.01](user-stories#us010501)
+|| [US01.04.01](user-stories#us010401)
+||[US01.04.01](user-stories#us010501)
 |Brief description:| User can access claim edit screen from edit button
  only when allowed to do so.
 |Triggering event:| User wants to edit claim
@@ -61,24 +62,26 @@ Test Source |PressEditButtonTest
 
 |UC1.5|    |
 |---|---|
-|Use case name:| 
+|Use case name:| Delete Expense Claim
 Related User Stories:| [US01.02.01](user-stories#us010201)
-|| [US01.04.01](user-stories#us010501)
-|Brief description:| 
-|Triggering event:| 
-|Actors:| 
-|Preconditions:| 
-|Postconditions:| 
-Basic Flow:|1. 
-Exception:|1. 
-||1.1 
-Test Description| 
-Test Source |[DERP]
+|| [US01.04.01](user-stories#us010401)
+|| [US01.05.01](user-stories#us010501)
+|Brief description:| User can delete specified claim if Claim is editable
+|Triggering event:| User wants to delete Claim 
+|Actors:| Claimant(User)
+|Preconditions:| 1.Claim exists
+||2. User presses "Delete Claim" Button
+|Postconditions:| Claim is deleted
+|Basic Flow:|1. User presses delete item button
+||2. Item is deleted
+|Exception:|N/A
+Test Description| Tests to see if delete button works when claim isn't editable as well as if claim is actually removed when delete button is Editable
+Test Source |PressDeleteButtonTest.java
 
 
 |UC1.6|    |
 |---|---|
-|Use case name:| 
+|Use case name:| User Data Kept
 Related User Stories:| [US01.06.01](user-stories#us010601)
 |Brief description:| 
 |Triggering event:| 
@@ -86,8 +89,7 @@ Related User Stories:| [US01.06.01](user-stories#us010601)
 |Preconditions:| 
 |Postconditions:| 
 Basic Flow:|1. 
-Exception:|1. 
-||1.1 
+Exception:|
 Test Description| 
 Test Source |[DERP]
 
