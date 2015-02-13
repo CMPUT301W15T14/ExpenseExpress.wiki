@@ -246,7 +246,7 @@ Basic Flow:|1. When viewing an expense item,if there is a photo receipt exist.
 ||2. Click on the photo to zoom in and view it.
 ||3. Click again it will zoom out and go back to the expense view page.
 Exception:|1. No photo exist in the expense.
-Test Description| 1.Prepare a completed expense with photo receipt <br> 2. Click on photo receipt will zoom in it. <br> 3. Click on again it will zoom out.
+Test Description| 1. Click on photo receipt will zoom in it. <br> 3. Click on again it will zoom out.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -260,7 +260,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Postconditions:| The picture added to this expense will delete after claimant click "delete receipt" button.
 Basic Flow:|1. when editing an expense click on "delete receipt" button.
 Exception:|2. No photo receipt.
-Test Description| 1.Prepare an expense with picture <br> 2. Click "delete receipt" button, it shows a message "receipt has been deleted".The photo will not be shown. 
+Test Description| 1. Click "delete receipt" button, it shows a message "receipt has been deleted".The photo will not be shown. 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
