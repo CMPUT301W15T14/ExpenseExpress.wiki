@@ -414,7 +414,7 @@ Exception:|1. "Claim does not exist"
 Test Description| Test visibility of the expense list.
 || Test updating of the expense list.
 || Test the proper ordering of expenses in the list.
-Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+Test Source |[ListExpensesTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpensesTest.java) 
 
 
 
