@@ -229,7 +229,8 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 Basic Flow:|1. when adding or editing an expense, click "add receipt" on menu.
 ||2. shows 2 options:1, take a photo. 2,choose from album.
 Exception:|1. No camera detected.
-Test Description| 1.during the process of claiming an expense, there is an add photo button <br> 2. click that button turns out 2 options 1.picture a photo 2. choose a picture from your phone. <br> 3. picture or choose a picture and add it into the expense.<br> 4.open the expense in the expense list to see if there is a picture. <br> 5. click edit on the expense and change another picture.
+||2. No photo in album.
+Test Description| 1.take or choose a picture and add it to an expense. 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -245,8 +246,8 @@ Basic Flow:|1. When viewing an expense item,if there is a photo receipt exist.
 ||2. Click on the photo to zoom in and view it.
 ||3. Click again it will zoom out and go back to the expense view page.
 Exception:|1. No photo exist in the expense.
-||2. The photo is not clearly to see.
-Test Description| 1.prepare a completed expense with picture <br> 2. click "see attach" button will turns out the picture in a fixed size automatically <br> 3. click on the picture it should be closed.
+
+Test Description| 1.prepare a completed expense with picture <br> 2. click on picture will zoom in it. <br> 3. click on againg it will zoom out.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
