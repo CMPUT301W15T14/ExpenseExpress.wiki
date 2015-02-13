@@ -275,7 +275,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 Basic Flow:|1. Click "add photo" button.
 ||2. Take or choose a photo, but size is greater than 65536 bytes.
 Exception:|2. Szie is under 65536 bytes.
-Test Description| 1.prepare a completed expense with no picture <br> 2. click "attach" button add a oversize picutre <br> 3. it should show the massage "the size of the imagine is oversized". <br> 4. add a right size piture again and it will be successfully added
+Test Description|  1. Click "add receipt" button ,add a picutre <br> 2. It should show the massage "the size of the imagine is oversized" if the size is greater than 65536 bytes. Otherwise, the photo will be added.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
