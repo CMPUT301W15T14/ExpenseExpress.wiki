@@ -387,11 +387,8 @@ Basic Flow:|1. User invokes UC 8.1
 ||3. User selects option to view summary.
 ||4. System loads information related to the claim.
 ||5. System displays all details of the selected claim. 
-Exception:|1. ....
-Test Description| ....
-|| ....
-|| ....
-Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+Test Description| Check information contained within summary activity.
+Test Source |[ClaimSummaryTest](https://github.com/CMPUT301W15T14) 
 
 
 
