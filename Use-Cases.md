@@ -31,7 +31,6 @@ Basic Flow:|1. Claimant start at the main screen
 ||2. Claimant selects an expense claim
 ||3. Goes to the summary screen containing the claim's details  
 |Exception:|N/A 
-|Test Description:|N/A 
 |Test Source:|N/A
 
 
