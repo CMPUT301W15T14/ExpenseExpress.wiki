@@ -310,7 +310,7 @@ Test Descriptions:|create a expense claim
 ||try to submit an incomplete expense claim and check to see if it is allowed
 ||complete the expense claim and submit it. Return the status to check to see if it is submitted
 ||try to edit the claim and see if it allows the user to do it
-Test Source:|
+Test Source:|[SubmitClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/SubmitClaimTest.java)
 
 
 
