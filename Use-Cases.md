@@ -422,11 +422,8 @@ Basic Flow:|1. User invokes UC 8.3
 ||3. User selects the option to view the attached photographic receipt.
 ||4. System loads the receipt.
 ||5. System displays the receipt.
-Exception:|1. ....
-Test Description| ....
-|| ....
-|| ....
-Test Source |[DERP](https://github.com/CMPUT301W15T14) 
+Exception:|1. Receipt image must be under 64kB.
+Test Source | N/A
 
 
 
