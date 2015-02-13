@@ -1,5 +1,76 @@
 # Use Cases
 
+|UC1.1|    |
+|---|---|
+|Use case name:| 
+Related User Stories:| [US01.01.01](user-stories#us010101)
+|| [US01.02.01](user-stories#us010201)
+|Brief description:| 
+|Triggering event:| 
+|Actors:| 
+|Preconditions:| 
+|Postconditions:| 
+Basic Flow:|1. 
+Exception:|1. 
+||1.1 
+Test Description| 
+Test Source |[DERP]
+
+
+
+|UC1.2|    |
+|---|---|
+|Use case name:| 
+Related User Stories:| [US01.03.01](user-stories#us010301)
+|Brief description:| 
+|Triggering event:| 
+|Actors:| 
+|Preconditions:| 
+|Postconditions:| 
+Basic Flow:|1. 
+Exception:|1. 
+||1.1 
+Test Description| 
+Test Source |[DERP]
+
+
+
+|UC1.3|    |
+|---|---|
+|Use case name:| 
+Related User Stories:| [US01.02.01](user-stories#us010201)
+|| [US01.04.01](user-stories#us010501)
+|| [US01.04.01](user-stories#us010501)
+|Brief description:| 
+|Triggering event:| 
+|Actors:| 
+|Preconditions:| 
+|Postconditions:| 
+Basic Flow:|1. 
+Exception:|1. 
+||1.1 
+Test Description| 
+Test Source |[DERP]
+
+
+
+|UC1.4|    |
+|---|---|
+|Use case name:| 
+Related User Stories:| [US01.06.01](user-stories#us010601)
+|Brief description:| 
+|Triggering event:| 
+|Actors:| 
+|Preconditions:| 
+|Postconditions:| 
+Basic Flow:|1. 
+Exception:|1. 
+||1.1 
+Test Description| 
+Test Source |[DERP]
+
+
+
 |UC2.1|    |
 |---|---|
 |Use case name:| List Expense Claims
