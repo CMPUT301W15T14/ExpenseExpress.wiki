@@ -124,7 +124,7 @@ User stories and use cases to be done later in project part 5
 
   - [US08.06.01 Add Comments to a Submitted Expense Claim](user-stories#us080601)
 
-  - [[US08.07.01 Return Submitted Claim as not Approved](user-stories#us080701)
+  - [US08.07.01 Return Submitted Claim as not Approved](user-stories#us080701)
 
   - [US08.08.01 Approve a Submitted Expense Claim](user-stories#us080801)
 
