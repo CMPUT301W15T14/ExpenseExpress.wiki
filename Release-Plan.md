@@ -77,3 +77,18 @@ The major user stories and use cases to be completed by project part 4
  
 
 ### **Project Part 5**
+User stories and use cases to be done later in project part 5
+
+**Expense Claims / Overall** 
+
+  - [US01.06.01 Save Data](user-stories#us010601)
+
+**Expense Items / Receipts**
+
+  - [US06.01.01 Take and Attach a Receipt to an Expense Item](user-stories#us060101)
+
+  - [US06.02.01 View Receipt for a Expense Item](user-stories#us060201)
+
+  - [US06.03.01 Edit Receipt for a Expense Item](user-stories#us060301)
+
+  - [US06.04.01 Receipt Image File under 65536 bytes](user-stories#us060401)
