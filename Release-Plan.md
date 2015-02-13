@@ -80,7 +80,7 @@ The major user stories and use cases to be completed by project part 4
   - [US07.01.01 Submit a Claim for Approval](user-stories#us070101)
 (Use case 7.1)
 
-  - [US07.02.01 Visual Warning if Clamaint try to submit an incomplete claim](user-stories#us070201)
+  - [US07.02.01 Visual Warning if Claimant try to submit an incomplete claim](user-stories#us070201)
 (Use case 7.1)
 
   - [US07.03.01 Returned Expense Claim](user-stories#us070301)
