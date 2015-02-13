@@ -214,7 +214,7 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 Basic Flow:|1. Claimant click on a claim in claimlist.
 ||2. If there are expense items exist, show their datails by the order of entry.
 Exception:|1. No expense items in the claimed date range.
-Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.provide a date range for a claim. <br> 3.check which of those expenses are in that date range <be> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. if any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
+Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.provide a date range for a claim. <br> 3.check which of those expenses are in that date range <br> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. if any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -235,17 +235,17 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 
 |US6.2.1 |    |
 |---|---|
-|Use case name:|View Receipt for a Expense Item
+|Use case name:|View Receipt for an Expense Item
 |Brief description:| Claimant can view the picture that attached to the expense.
 |Triggering event:| User click on "see attach" button.
 |Actors:|Claimant
 |Preconditions:| Claimant has added a picture to an expense.
 |Postconditions:|The picture added to this expense will show after claimant click "see attach" button.
-Basic Flow:|1. derp2
-||2. derp2
-||3. derp3
-Exception:|2. derpEP1
-||2. derpEP2
+Basic Flow:|1. When viewing an expense item,if there is a photo receipt exist. 
+||2. Click on the photo to zoom in and view it.
+||3. Click again it will zoom out and go back to the expense view page.
+Exception:|1. No photo exist in the expense.
+||2. The photo is not clearly to see.
 Test Description| 1.prepare a completed expense with picture <br> 2. click "see attach" button will turns out the picture in a fixed size automatically <br> 3. click on the picture it should be closed.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
@@ -254,16 +254,15 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |---|---|
 |Use case name:|Edit Receipt for a Expense Item
 |Brief description:| Claimant can edit the picture add to the expense.
-|Triggering event:| when editing an expense click on "delete attach" button.
+|Triggering event:| when claimnat wants to delete receipt photo.
 |Actors:|Claimant
 |Preconditions:| Claimant had added a picture to an expense.
 |Postconditions:| The picture added to this expense will delete after claimant click "delete attach" button.
-Basic Flow:|1. derp2
-||2. derp2
-||3. derp3
-Exception:|2. derpEP1
-||2. derpEP2
-Test Description| 1.prepare a completed expense with picture <br> 2. click "delete attach" button, it shows a meesage "attach has been deleted" <br> 3. the picture attachment gone and status change to incomplete.
+Basic Flow:|1. when editing an expense click on "delete attach" button.
+
+Exception:|2. No photo receipt.
+
+Test Description| 1.prepare an expense with picture <br> 2. click "delete attach" button, it shows a message "attach has been deleted" <br> 3. the picture attachment gone and status change to incomplete.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
