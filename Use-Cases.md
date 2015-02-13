@@ -214,8 +214,7 @@ Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 Basic Flow:|1. Claimant click on a claim in claimlist.
 ||2. If there are expense items exist, show their datails by the order of entry.
 Exception:|1. No expense items in the claimed date range.
-
-|Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.check if they are in expense list(should be 3) . <br> 3.check if the 3 expense Claims are not empty and including all the details. <be> 4. if any information is missing, show status as incomplete otherwise it will show compelete.
+Test Description| 1. provide some of expenses with different date(ex.Jan1,Jan2,Jan3) <br> 2.check if they are in expense list(should be 3) . <br> 3.check if the 3 expense Claims are not empty and including all the details. <be> 4. if any information is missing, show status as incomplete otherwise it will show compelete.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
