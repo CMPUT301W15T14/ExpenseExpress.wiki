@@ -20,18 +20,19 @@ Test Source |[DERP]
 
 |UC1.2|    |
 |---|---|
-|Use case name:| 
+|Use case name:|View Expense Claim and its Details 
 Related User Stories:| [US01.03.01](user-stories#us010301)
-|Brief description:| 
-|Triggering event:| 
-|Actors:| 
-|Preconditions:| 
-|Postconditions:| 
-Basic Flow:|1. 
-Exception:|1. 
-||1.1 
-Test Description| 
-Test Source |[DERP]
+|Brief description:|Allows claimant to select an existing expense claim to view its details
+|Triggering event:|When the claimant selects an expense claim 
+|Actors:|claimant
+|Preconditions:|There is an existing expense claim 
+|Postconditions:|Goes to a screen that shows the claim's details 
+Basic Flow:|1. Claimant start at the main screen
+||2. Claimant selects an expense claim
+||3. Goes to the summary screen containing the claim's details  
+|Exception:|N/A 
+|Test Description:|N/A 
+|Test Source:|N/A
 
 
 
