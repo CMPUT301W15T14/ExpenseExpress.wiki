@@ -473,11 +473,10 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 |Actors:|Claimant
 |Preconditions:| No Internet access.
 |Postconditions:| Claimant can add and edit expense claim and items.
-Basic Flow:|1. derp2
-||2. derp2
-||3. derp3
-Exception:|2. derpEP1
-||2. derpEP2
-Test Description| 
+Basic Flow:|1.While offline click edit expense or add expense.
+Exception:|1.None 
+Test Description| 1.Setup a expense.
+||2. Edit it while offline.
+||3. Edit it while online.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
