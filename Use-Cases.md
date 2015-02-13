@@ -230,7 +230,7 @@ Basic Flow:|1. when adding or editing an expense, click "add receipt" on menu.
 ||2. shows 2 options:1, take a photo. 2,choose from album.
 Exception:|1. No camera detected.
 ||2. No photo in album.
-Test Description| 1.take or choose a picture and add it to an expense. 
+Test Description| 1.take or choose a photo and add it to an expense. 
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -238,7 +238,7 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |---|---|
 |Use case name:|View Receipt for an Expense Item
 |Brief description:| Claimant can view the picture that attached to the expense.
-|Triggering event:| User click on "see attach" button.
+|Triggering event:| User click on "see receipt" button.
 |Actors:|Claimant
 |Preconditions:| Claimant has added a picture to an expense.
 |Postconditions:|The picture added to this expense will show after claimant click "see attach" button.
@@ -246,8 +246,7 @@ Basic Flow:|1. When viewing an expense item,if there is a photo receipt exist.
 ||2. Click on the photo to zoom in and view it.
 ||3. Click again it will zoom out and go back to the expense view page.
 Exception:|1. No photo exist in the expense.
-
-Test Description| 1.prepare a completed expense with picture <br> 2. click on picture will zoom in it. <br> 3. click on againg it will zoom out.
+Test Description| 1.prepare a completed expense with photo receipt <br> 2. click on photo receipt will zoom in it. <br> 3. click on again it will zoom out.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
@@ -258,12 +257,10 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |Triggering event:| when claimnat wants to delete receipt photo.
 |Actors:|Claimant
 |Preconditions:| Claimant had added a picture to an expense.
-|Postconditions:| The picture added to this expense will delete after claimant click "delete attach" button.
-Basic Flow:|1. when editing an expense click on "delete attach" button.
-
+|Postconditions:| The picture added to this expense will delete after claimant click "delete receipt" button.
+Basic Flow:|1. when editing an expense click on "delete receipt" button.
 Exception:|2. No photo receipt.
-
-Test Description| 1.prepare an expense with picture <br> 2. click "delete attach" button, it shows a message "attach has been deleted" <br> 3. the picture attachment gone and status change to incomplete.
+Test Description| 1.prepare an expense with picture <br> 2. click "delete receipt" button, it shows a message "receipt has been deleted" <br> 3. the receipt gone.
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
 
