@@ -56,7 +56,7 @@ Related User Stories:| [US01.02.01](user-stories#us010201)
 ||3. User presses "Finish Editing Claim" button
 |Exception:|1. Data input(s) left blank
 Test Description| Test presses button so see if it works. It should only work if claim is editable
-Test Source |PressEditButtonTest
+Test Source |PressEditButtonTest.java
 
 
 
@@ -83,15 +83,16 @@ Test Source |PressDeleteButtonTest.java
 |---|---|
 |Use case name:| User Data Kept
 Related User Stories:| [US01.06.01](user-stories#us010601)
-|Brief description:| 
-|Triggering event:| 
-|Actors:| 
-|Preconditions:| 
-|Postconditions:| 
-Basic Flow:|1. 
-Exception:|
-Test Description| 
-Test Source |[DERP]
+|Brief description:| When user closes app, data input should be saved
+|Triggering event:| User closes app
+|Actors:| Claimant(User)
+|Preconditions:| App has data saved to it
+|Postconditions:| App keeps data saved to it upon start-up
+|Basic Flow:|1. User closes app
+||2. User opens app to find that nothing is lost
+|Exception:|N/A
+|Test Description| Tests to see if data remains in the system upon app close and re-open
+|Test Source |DataSavedTest.java
 
 
 
