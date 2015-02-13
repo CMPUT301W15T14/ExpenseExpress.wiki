@@ -234,7 +234,9 @@ Exception:|1. No camera detected or Receipt over 65536 bytes
 ||2. No photo in album.
 Test Description| 1.Take or choose a photo and add it to an expense. 
 |
-Test Source |[LINK](https://github.com/CMPUT301W15T14) 
+Test Source |[ExpenseReceiptTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseReceiptTest.java) 
+
+
 
 |UC6.2|    |
 |---|---|
@@ -251,7 +253,9 @@ Basic Flow:|1. When viewing an expense item,if there is a photo receipt exist.
 Exception:|1. No photo exist in the expense.
 Test Description| 1. Click on photo receipt will zoom in it. <br> 3. Click on again it will zoom out.
 |
-Test Source |[LINK](https://github.com/CMPUT301W15T14) 
+Test Source |N/A
+
+
 
 |UC6.3|    |
 |---|---|
