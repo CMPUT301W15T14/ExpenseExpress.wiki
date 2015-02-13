@@ -409,10 +409,11 @@ Basic Flow:|1. User invokes UC 8.1
 ||3. User selects option to view related expenses.
 ||4. System loads related expenses.
 ||5. System displays displays expenses, ordered by entry.
-Exception:|1. ....
-Test Description| ....
-|| ....
-|| ....
+Exception:|1. "Claim does not exist"
+||1.1 System initiates user to make a new expense. 
+Test Description| Test visibility of the expense list.
+|| Test updating of the expense list.
+|| Test the proper ordering of expenses in the list.
 Test Source |[DERP](https://github.com/CMPUT301W15T14) 
 
 
