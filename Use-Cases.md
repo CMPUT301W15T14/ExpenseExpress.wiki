@@ -365,9 +365,9 @@ Test Source:|[ApprovedClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpres
 |Use case name:| List Expense Claims for Approver
 Related User Stories:| [US08.01.01](user-stories#us080101)
 || [US08.02.01](user-stories#us080201)
-|Brief description:| Allow the Approver to view all submitted(claim status as submitted) expense claims ordered by starting date of travel, and in order from most recent to oldest. The list will include information regarding each claims starting date of travel, destination(s) of travel, claim status, total currency amounts, the claimants name, and also any approver name.
+|Brief description:| Allow the Approver to view all [Submitted](Glossary#submitted)(User) expense claims ordered by starting date of travel, and in order from most recent to oldest. The list will include information regarding each claims starting date of travel, destination(s) of travel, claim status, total currency amounts, the claimants name, and also any approver name.
 |Triggering event:| Approver wants to view a list of submitted expense claims.
-|Actors:| Approver(User)
+|Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| A claim must exist.
 |Postconditions:| System must display a list of ordered expense claims.
 Basic Flow:|1. User opens the application.
@@ -388,7 +388,7 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 Related User Stories:| [US08.03.01](user-stories#us080301)
 |Brief description:| Allow the Approver to view the summary of a submitted expense claim.
 |Triggering event:| Approver wants to view a submitted expense claim.
-|Actors:| Approver(User)
+|Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| Claimant must submit a claim for further approval.
 |Postconditions:| System must display the summary of the desired expense claim.
 Basic Flow:|1. User invokes UC 8.1
@@ -410,7 +410,7 @@ Test Source |[DERP](https://github.com/CMPUT301W15T14)
 Related User Stories:| [US08.04.01](user-stories#us080401)
 |Brief description:| Allow the Approver to view a list of all expenses related to claim, ordered by entry. The list will include information regarding each expenses date of occurence, the category, the textual decription, amount spent, unit of currency, and an indication of photographic receipt.
 |Triggering event:| Approver wants to view all expenses related to a specific claim.
-|Actors:| Approver(User)
+|Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| Claimant must submit a claim for further approval.
 |Postconditions:| System must display a list of ordered expenses.
 Basic Flow:|1. User invokes UC 8.1
@@ -439,7 +439,7 @@ Basic Flow:|1. User invokes UC 8.3
 ||2. User selects an expense from the list.
 ||3. User selects the option to view the attached photographic receipt.
 ||4. System loads the receipt.
-||5/ System displays the receipt.
+||5. System displays the receipt.
 Exception:|1. ....
 Test Description| ....
 || ....
