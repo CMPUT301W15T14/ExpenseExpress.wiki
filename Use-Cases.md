@@ -1,20 +1,21 @@
 # Use Cases
 
-|UC1.1|    |
+|UC1.1 + UC1.2|    |
 |---|---|
 |Use case name:| Create Expense Claim
 Related User Stories:| [US01.01.01](user-stories#us010101)
 || [US01.02.01](user-stories#us010201)
-|Brief description:| Allow the claimant to create a new expense claim. The claim must include the claimants name, a starting and ending date of travel, locations of travel, and reasons for travel.
+|Brief description:| Allow the claimant to create a new expense claim. The claim must include the claim name, a starting and ending date of travel, locations of travel, and reasons for travel.
 |Triggering event:| Claimant wants to create a new Expense Claim.
 |Actors:| Claimant(User)
-|Preconditions:| 
-|Postconditions:| 
-Basic Flow:|1. 
-Exception:|1. 
-||1.1 
-Test Description| 
-Test Source |[DERP]
+|Preconditions:| Press "Create New Claim"
+|Postconditions:| Press "Finish Creating Claim"
+Basic Flow:|1. User presses "Create New Claim" button
+||2. User fills in all blanks (claim name, a starting and ending date of travel, locations of travel, and reasons for travel)
+||3. User presses "Finish Creating Claim" button
+Exception:|1. if data entry incomplete
+Test Description| put's data into claim and tests to see if claim outputs the same data
+Test Source |ClaimDataInputTest.java + ClaimDestinationTest.java
 
 
 
