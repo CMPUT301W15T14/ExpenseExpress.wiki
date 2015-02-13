@@ -270,15 +270,13 @@ Test Source |[LINK](https://github.com/CMPUT301W15T14)
 |---|---|
 |Use case name:| Receipt Image File under 65536 bytes
 |Brief description:| The size of the picture that attached to the expense need to be under 65536 bytes.
-|Triggering event:| when adding a picture.
+|Triggering event:| Claimant wants to add a picture.
 |Actors:|Claimant
-|Preconditions:| Claimant has a picture to add to an expense.
+|Preconditions:| Claimant has to add a picture to an expense.
 |Postconditions:| If the picture is bigger that 65536 bytes it will not be added and show that"the size of the imagine is too big".
-Basic Flow:|1. derp2
-||2. derp2
-||3. derp3
-Exception:|2. derpEP1
-||2. derpEP2
+Basic Flow:|1. Click "add photo" button.
+||2. Take or choose a photo, but size is greater than 65536 bytes.
+Exception:|2. Szie is under 65536 bytes.
 Test Description| 1.prepare a completed expense with no picture <br> 2. click "attach" button add a oversize picutre <br> 3. it should show the massage "the size of the imagine is too big". <br> 4. add a right size piture again and it will be successfully added
 |
 Test Source |[LINK](https://github.com/CMPUT301W15T14) 
