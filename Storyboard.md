@@ -4,7 +4,7 @@
 [Storyboard PDF](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/Storyboard/storyboard.pdf)
 [Storyboard Walkthrough PDF](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/Storyboard/Storyboard%20Walkthrough.pdf)
 
-<iframe src="https://docs.google.com/presentation/d/1KYvekYvjfyhqWFcCKb6gzwDhn6VqLDHUy4NkRvzd63M/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Story Board Scenario](https://docs.google.com/presentation/d/1KYvekYvjfyhqWFcCKb6gzwDhn6VqLDHUy4NkRvzd63M/pub?start=false&loop=false&delayms=3000)
 
 
 ## Storyboard Walkthrough:
