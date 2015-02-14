@@ -1,6 +1,6 @@
 # Use Cases
 
-|UC1.1 + UC1.2|    |
+|UC 1|    |
 |---|---|
 |Use case name:| Create Expense Claim
 Related User Stories:| [US01.01.01](user-stories#us010101)
@@ -19,7 +19,7 @@ Test Source | [ClaimDataInputTest](https://github.com/CMPUT301W15T14/ExpenseExpr
 
 
 
-|UC1.3|    |
+|UC 2|    |
 |---|---|
 |Use case name:|View Expense Claim and its Details 
 Related User Stories:| [US01.03.01](user-stories#us010301)
@@ -37,12 +37,12 @@ Basic Flow:|1. Claimant start at the main screen
 
 
 
-|UC1.4|    |
+|UC 3|    |
 |---|---|
 |Use case name:| Edit expense claim
 Related User Stories:| [US01.02.01](user-stories#us010201)
 || [US01.04.01](user-stories#us010401)
-||[US01.04.01](user-stories#us010501)
+||[US01.05.01](user-stories#us010501)
 |Brief description:| User can access claim edit screen from edit button only when allowed to do so.
 |Triggering event:| User wants to edit claim
 |Actors:| Claiment(User)
@@ -59,7 +59,7 @@ Test Source | [PressEditButtonTest](https://github.com/CMPUT301W15T14/ExpenseExp
 
 
 
-|UC1.5|    |
+|UC 4|    |
 |---|---|
 |Use case name:| Delete Expense Claim
 Related User Stories:| [US01.02.01](user-stories#us010201)
@@ -78,7 +78,7 @@ Test Description| Tests to see if delete button works when claim isn't editable 
 Test Source | [PressDeleteButtonTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/PressDeleteButtonTest.java)
 
 
-|UC1.6|    |
+|UC 5|    |
 |---|---|
 |Use case name:| User Data Kept
 Related User Stories:| [US01.06.01](user-stories#us010601)
@@ -95,7 +95,7 @@ Related User Stories:| [US01.06.01](user-stories#us010601)
 
 
 
-|UC2.1|    |
+|UC 6|    |
 |---|---|
 |Use case name:| List Expense Claims
 Related User Stories:| [US02.01.01](user-stories#us020101)
