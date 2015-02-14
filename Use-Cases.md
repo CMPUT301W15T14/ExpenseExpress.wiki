@@ -117,7 +117,7 @@ Test Source |[ListExpenseClaimsTest](https://github.com/CMPUT301W15T14/ExpenseEx
 
 
 
-|UC3.1|     |
+|UC 7|     |
 |---|---| 
 |User Case Name:|Give Tags to Expense Claim 
 |Related User Stories:|[US03.01.01](user-stories#us030101)
@@ -139,7 +139,7 @@ Test Source:|[GiveTagsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blo
 
 
 
-|UC3.2|    |
+|UC 8|    |
 |---|---| 
 |User Case Name:|Manage Tags
 |Related User Stories:|[US03.02.01](user-stories#us030201)
@@ -161,7 +161,7 @@ Test Source:|[ManageTagsTest] (https://github.com/CMPUT301W15T14/ExpenseExpress/
 
 
 
-|UC3.3|     |
+|UC 9|     |
 |---|---|
 |User Case Name:|Filter Expense Claim by Tags
 |Related User Stories:|[US03.03.01](user-stories#us030301)
@@ -181,7 +181,7 @@ Test Source:|[FilterByTagsTest](https://github.com/CMPUT301W15T14/ExpenseExpress
 
 
 
-|UC4.1|    |
+|UC 10|    |
 |---|---|
 |Use case name:| Adding/initializing and remove multiple expense items
 |Related User Stories:| [US04.01.01](user-stories#us040101) (Adding/initializing); [US04.07.01](user-stories#us040701) (Removing); [US04.08.01](user-stories#us040801) (Navigation)
@@ -208,7 +208,7 @@ Test Source |[AddInializeRemoveMultipleExpensesTest.java](https://github.com/CMP
 
 
 
-|UC4.2|    |
+|UC 11|    |
 |---|---|
 |Use case name:| Expense Category
 |Related User Stories| [US04.02.01](user-stories#us040201) (Category); [US04.06.01](user-stories#us040601) (Editing fields in general)
@@ -227,7 +227,7 @@ Test Description| Tests whether category is properly set
 || Tests the predefined list of category's existence
 Test Source |[ExpenseCategoryTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java) 
 
-|UC4.3|    |
+|UC 12|    |
 |---|---|
 |Use case name:| Expense Item's Currency Unit
 |Related User Story:| [US04.03.01](user-stories#us040301) (Currency); [US04.06.01](user-stories#us040601) (Editing fields in general)
@@ -246,7 +246,7 @@ Test Description| Tests whether currency is properly set
 || Tests the predefined list of currency's existence
 Test Source |[ExpenseCurrencyTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCurrencyTest.java)
 
-|UC4.4|    |
+|UC 13|    |
 |---|---|
 |Use case name:| Flag an Expense Item with an Incompleteness Indicator
 |Related User Story:| [US04.04.01](user-stories#us040401)
@@ -264,7 +264,7 @@ Exception:|1. No expense items associated with claim
 Test Description| Tests raising and removing the flag
 Test Source |[IncompletenessFlagTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/IncompletenessFlagTest.java)
 
-|UC4.5|    |
+|UC 14|    |
 |---|---|
 |Use case name:| View Expense Item and its Details
 |Related User Stories:| [US04.05.01](user-stories#us040501)
@@ -280,7 +280,7 @@ Exception:|1. No expense items associated with claim
 Test Description| Tests getting the detail fields after they have been initialized
 Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
 
-|UC4.6|    |
+|UC 15|    |
 |---|---|
 |Use case name:| Edit Expense Items
 |Related User Stories:| [US04.06.01](user-stories#us040601)
@@ -298,7 +298,7 @@ Exception:|1. Status is not _In Progess_ or _Returned_.
 Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
 Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
 
-|UC5.1|    |
+|UC 16|    |
 |---|---|
 |Use case name:|List Expense Items
 |Related User Stories:| [US05.01.01](user-stories#us050101)
@@ -314,7 +314,7 @@ Test Description| 1. Provide some of expenses with different dates <br> 2.Provid
 |
 Test Source |[ListExpenseItemTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseItemsTest.java) 
 
-|UC6.1|    |
+|UC 17|    |
 |---|---|
 |Use case name:|Take and Attach a Receipt under 65536 bytes to an Expense Item
 |Related User Stories:| [US06.01.01](user-stories#us060101)(Take and Attach); [US06.01.01](user-stories#us060401)(Receipt under 65536) 
@@ -333,7 +333,7 @@ Test Source |[ExpenseReceiptTest](https://github.com/CMPUT301W15T14/ExpenseExpre
 
 
 
-|UC6.2|    |
+|UC 18|    |
 |---|---|
 |Use case name:|View Receipt for an Expense Item
 |Related User Stories:| [US06.02.01](user-stories#us060201)
@@ -352,7 +352,7 @@ Test Source |N/A
 
 
 
-|UC6.3|    |
+|UC 19|    |
 |---|---|
 |Use case name:|Edit Receipt for a Expense Item
 |Related User Stories:| [US06.03.01](user-stories#us060301)
@@ -369,7 +369,7 @@ Test Source |[EditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/
 
 
 
-|UC7.1|     |
+|UC 20|     |
 |---|---|
 |User Case Name:|Submit a Claim for Approval
 |Related User Stories:| [US07.01.01](user-stories#us070101)(submit claim); [US07.02.01](user-stories#us070201)(Visual warning)
@@ -393,7 +393,7 @@ Test Source:|[SubmitClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/
 
 
 
-|UC7.2|     |
+|UC 21|     |
 |---|---|
 |User Case Name:|Returned Expense Claim
 |Related User Stories:| [US07.03.01](user-stories#us070301)(returned claim); [US07.05.01](user-stories#us070501)(approver's name and comments)
@@ -416,7 +416,7 @@ Test Source:|[ReturnClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/
 
 
 
-|UC7.3|     |
+|UC 22|     |
 |---|---|
 |User Case Name:|Approved Expense Claims
 |Related User Stories:| [US07.04.01](user-stories#us070401)(approved Claims); [US07.05.01](user-stories#us070501)(approver's name and comments)
@@ -439,7 +439,7 @@ Test Source:|[ApprovedClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpres
 
 
 
-|UC 8.1|    |
+|UC 23|    |
 |---|---|
 |Use case name:| List Expense Claims for Approver
 Related User Stories:| [US08.01.01](user-stories#us080101)
@@ -461,7 +461,7 @@ Test Source |[ListExpenseClaimsTest](https://github.com/CMPUT301W15T14/ExpenseEx
 
 
 
-|UC 8.2|    |
+|UC 24|    |
 |---|---|
 |Use case name:| Expense Claim Summary for Approver
 Related User Stories:| [US08.03.01](user-stories#us080301)
@@ -470,7 +470,7 @@ Related User Stories:| [US08.03.01](user-stories#us080301)
 |Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| Claimant must submit a claim for further approval.
 |Postconditions:| System must display the summary of the desired expense claim.
-Basic Flow:|1. User invokes UC 8.1
+Basic Flow:|1. User invokes UC 23
 ||2. User selects an expense claim from the list.
 ||3. User selects option to view summary.
 ||4. System loads information related to the claim.
@@ -480,7 +480,7 @@ Test Source |[ClaimSummaryTest](https://github.com/CMPUT301W15T14/ExpenseExpress
 
 
 
-|UC 8.3|    |
+|UC 25|    |
 |---|---|
 |Use case name:| List Expenses of Claim for Approver
 Related User Stories:| [US08.04.01](user-stories#us080401)
@@ -489,7 +489,7 @@ Related User Stories:| [US08.04.01](user-stories#us080401)
 |Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| Claimant must submit a claim for further approval.
 |Postconditions:| System must display a list of ordered expenses.
-Basic Flow:|1. User invokes UC 8.1
+Basic Flow:|1. User invokes UC 23
 ||2. User selects an expense claim from the list.
 ||3. User selects option to view related expenses.
 ||4. System loads related expenses.
@@ -503,7 +503,7 @@ Test Source |[ListExpensesTest](https://github.com/CMPUT301W15T14/ExpenseExpress
 
 
 
-|UC 8.4|    |
+|UC 26|    |
 |---|---|
 |Use case name:| View Attached Receipt for Approver
 Related User Stories:| [US08.05.01](user-stories#us080501)
@@ -512,7 +512,7 @@ Related User Stories:| [US08.05.01](user-stories#us080501)
 |Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| An expense must have an attached receipt(indicator displayed from UC 8.3)
 |Postconditions:| System must display the attached photographic receipt.
-Basic Flow:|1. User invokes UC 8.3
+Basic Flow:|1. User invokes UC 25
 ||2. User selects an expense from the list.
 ||3. User selects the option to view the attached photographic receipt.
 ||4. System loads the receipt.
@@ -522,7 +522,7 @@ Test Source | N/A
 
 
 
-|UC 8.5|    |
+|UC 27|    |
 |---|---|
 |Use case name:| Approve/Return Claim
 Related User Stories:| [US08.06.01](user-stories#us080601)
@@ -533,7 +533,7 @@ Related User Stories:| [US08.06.01](user-stories#us080601)
 |Actors:| [Approver](Glossary#approver)(User)
 |Preconditions:| Claim must be [Submitted](Glossary#submitted).
 |Postconditions:| Claim will be Approved/Returned to the Claimant.
-Basic Flow:|1. User invokes UC 8.1
+Basic Flow:|1. User invokes UC 23
 ||2. User selects an expense claim from the list.
 ||3. User selects the option to approve/return the claim.
 ||4. System initiates a dialog text box in order to attach comments.
@@ -547,7 +547,7 @@ Test Source |[ApproveClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress
 
 
 
-|UC9.1|    |
+|UC 28|    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
 Related User Stories:| [US09.01.01](user-stories#us090101)
