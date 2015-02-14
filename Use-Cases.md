@@ -43,8 +43,7 @@ Basic Flow:|1. Claimant start at the main screen
 Related User Stories:| [US01.02.01](user-stories#us010201)
 || [US01.04.01](user-stories#us010401)
 ||[US01.04.01](user-stories#us010501)
-|Brief description:| User can access claim edit screen from edit button
- only when allowed to do so.
+|Brief description:| User can access claim edit screen from edit button only when allowed to do so.
 |Triggering event:| User wants to edit claim
 |Actors:| Claiment(User)
 |Preconditions:|1. User presses "Edit Claim Button"
