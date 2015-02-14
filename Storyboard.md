@@ -2,6 +2,7 @@
 ![Storyboard for ExpenseExpress](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/Storyboard/storyboard.png?raw=true)
 
 [Storyboard PDF](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/Storyboard/storyboard.pdf)
+
 [Storyboard Walkthrough PDF](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/Storyboard/Storyboard%20Walkthrough.pdf)
 
 [Story Board Scenario](https://docs.google.com/presentation/d/1KYvekYvjfyhqWFcCKb6gzwDhn6VqLDHUy4NkRvzd63M/pub?start=false&loop=false&delayms=3000)
