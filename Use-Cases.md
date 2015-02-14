@@ -15,7 +15,7 @@ Basic Flow:|1. User presses "Create New Claim" button
 ||3. User presses "Finish Creating Claim" button
 Exception:|1. if data entry incomplete
 Test Description| put's data into claim and tests to see if claim outputs the same data
-Test Source |ClaimDataInputTest.java + ClaimDestinationTest.java
+Test Source | [ClaimDataInputTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimDataInputTest.java) + [ClaimDestinationTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimDestinationTest.java)
 
 
 
@@ -33,7 +33,7 @@ Basic Flow:|1. Claimant start at the main screen
 ||3. Goes to the summary screen containing the claim's details  
 |Exception:|N/A 
 |Test Description| Tests to see if claim data is output and is same as input
-|Test Source:|ClaimViewTest.java
+|Test Source:| [ClaimViewTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimViewTest.java)
 
 
 
@@ -55,7 +55,7 @@ Related User Stories:| [US01.02.01](user-stories#us010201)
 ||3. User presses "Finish Editing Claim" button
 |Exception:|1. Data input(s) left blank
 Test Description| Test presses button so see if it works. It should only work if claim is editable
-Test Source |PressEditButtonTest.java
+Test Source | [PressEditButtonTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/PressEditButtonTest.java)
 
 
 
@@ -75,7 +75,7 @@ Related User Stories:| [US01.02.01](user-stories#us010201)
 ||2. Item is deleted
 |Exception:|N/A
 Test Description| Tests to see if delete button works when claim isn't editable as well as if claim is actually removed when delete button is Editable
-Test Source |PressDeleteButtonTest.java
+Test Source | [PressDeleteButtonTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/PressDeleteButtonTest.java)
 
 
 |UC1.6|    |
@@ -91,7 +91,7 @@ Related User Stories:| [US01.06.01](user-stories#us010601)
 ||2. User opens app to find that nothing is lost
 |Exception:|N/A
 |Test Description| Tests to see if data remains in the system upon app close and re-open
-|Test Source |DataSavedTest.java
+|Test Source | [DataSavedTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/DataSavedTest.java)
 
 
 
