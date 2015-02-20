@@ -111,3 +111,7 @@ A **Claims** status after a **Claimant** has **Pushed** a claim from the app to 
 A **Claims** status after an **Approver** has rejected a **Submitted** claim.
 (See [**Claim Status**](#claim-status))
 
+# References (External Sources)
+### Currency:
+[Wikipedia: currency](www.en.wikipedia.org/wiki/currency)
+
