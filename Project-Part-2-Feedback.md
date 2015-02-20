@@ -12,5 +12,6 @@
 
 # Glossary -- Good (0.5/0.5)
   * Really nice, just missing an external reference: "Provide a list of useful informational references or links to related or competitive products."
+
 # Summary -- (6/6)
   * Good job :)
