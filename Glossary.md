@@ -112,6 +112,10 @@ A **Claims** status after an **Approver** has rejected a **Submitted** claim.
 (See [**Claim Status**](#claim-status))
 
 # References (Competitive Products)
-###
-[Replicon](https://www.replicon.com/lp/make-time-expense-tracking-easy-replicon.aspx?utm_source=google&utm_medium=ppc&utm_term=expense%252520tracking&utm_content=58835877381&utm_campaign=google%2520us%2520expense&utm_site=&utm_adgroup=Expense%2520Tracking&utm_match=p&utm_id=&adpos=1t1&lead_source=Search%252520Engine%252520-%252520Paid&campaign=70170000000BZ7F&lppage=/lp/make-time-expense-tracking-easy-replicon.aspx&gclid=CNa_mLrP8cMCFcZafgodmnkAWQ)
+###[SAP Travel Expense Report](https://play.google.com/store/apps/details?id=com.sap.mobile.travelreport&hl=en)
+
+### [Travel Expense](https://play.google.com/store/apps/details?id=com.aadhk.lite.tvlexpense&hl=en)
+
+### [Expense Tracker](https://play.google.com/store/apps/details?id=com.iappventures.expenselogfree&hl=en)
+
 
