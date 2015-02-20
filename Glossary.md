@@ -113,5 +113,5 @@ A **Claims** status after an **Approver** has rejected a **Submitted** claim.
 
 # References (External Sources)
 ### Currency:
-[Wikipedia: currency](http://www.en.wikipedia.org/wiki/currency)
+[Wikipedia: currency](http://www.en.wikipedia.org/wiki/currency#Modern_currencies)
 
