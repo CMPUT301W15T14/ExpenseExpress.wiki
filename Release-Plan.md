@@ -7,6 +7,10 @@ The major user stories and use cases to be completed by project part 4
 
   5 out of 6
 
+Update: Feb 20, 2015:
+
+We chose this because Claims are the main concept behind the whole application so this has to be done. This allows us to produce a reasonably functional prototype.
+
  - [US01.01.01 Record name, Start Date and End Date](user-stories#us010101)
 
  - [US01.02.01 Record Destinations and Associated Reasons](user-stories#us010201)
