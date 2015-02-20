@@ -10,3 +10,5 @@ Welcome to the ExpenseExpress wiki!
 [[Glossary]]
 
 [[Release Plan]]
+
+[[UML]]
