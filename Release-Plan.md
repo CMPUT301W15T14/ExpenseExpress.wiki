@@ -26,75 +26,75 @@ We chose this because Claims are the main concept behind the whole application s
   2 out of 2
 
  - [US02.01.01 List Expense Claims](user-stories#us020101)
-(Use case 2.1)
+(Use case 6)
 
  - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) 
-(Use case 2.1)
+(Use case 6)
 
 **Expense Claims / Tags**
 
   3 out of 3
 
   - [US03.01.01 Give Tags to Expense Claim](user-stories#us030101)
-(Use case 3.1)
+(Use case 7)
 
   - [US03.02.01 Manage Tags](user-stories#us030201)
-(Use case 3.2)
+(Use case 8)
  
   - [US03.03.01 Filter Expense Claim by Tags](user-stories#us030301)
-(Use case 3.3)
+(Use case 9)
 
 **Expense Items / Overall**
   
   8 out of 8
 
   - [US04.01.01 Create Expenses for a Claim](user-stories#us040101) 
-(Use case 4.1)
+(Use case 10)
 
   - [US04.02.01 Expense Category](user-stories#us040201) 
-(Use case 4.2)
+(Use case 11)
  
   - [US04.03.01 Expense Item's Currency Unit](user-stories#us040301) 
-(Use case 4.3)
+(Use case 12)
 
   - [US04.04.01 Flag an Expense Item with an Incompleteness Indicator](user-stories#us040401) 
-(Use case 4.4)
+(Use case 13)
 
   - [US04.05.01 View Expense Item and its Details](user-stories#us040501) 
-(Use case 4.5)
+(Use case 14)
  
   - [US04.06.01 Edit Expense Items](user-stories#us040601) 
-(Use case 4.2, 4.3, 4.6)
+(Use case 11, 12, 15)
 
   - [US04.07.01 Delete Expense Items](user-stories#us040701) 
-(Use case 4.1)
+(Use case 10)
 
   - [US04.08.01 Navigation for Expense Item](user-stories#us040801) 
-(Use case 4.1)
+(Use case 10)
 
 **Expense Items / Listing**
 
    1 out of 1
 
   - [US05.01.01 List Expense Items](user-stories#us050101)
-(Use case 5.1)
+(Use case 16)
 
 **Expense Claims / Statuses**
 
   - [US07.01.01 Submit a Claim for Approval](user-stories#us070101)
-(Use case 7.1)
+(Use case 20)
 
   - [US07.02.01 Visual Warning if Claimant try to submit an incomplete claim](user-stories#us070201)
-(Use case 7.1)
+(Use case 20)
 
   - [US07.03.01 Returned Expense Claim](user-stories#us070301)
-(Use case 7.2)
+(Use case 21)
 
   - [US07.04.01 Approved Expense Claims](user-stories#us070401)
-(Use case 7.3)
+(Use case 22)
 
   - [US07.05.01 View Name of the Approver and their comments](user-stories#us070501)
-(Use case 7.2, 7.3)
+(Use case 21, 22)
  
 
 ### **Project Part 5**
