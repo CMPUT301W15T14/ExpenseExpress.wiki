@@ -1,15 +1,16 @@
 ### **Project Part 4 - TO DO**
 The major user stories and use cases to be completed by project part 4
 
+Update: Feb 20, 2015:
+
+We chose this because Claims and their applicable expenses are the main concept behind the whole application so this has to be done. This allows us to produce a reasonably functional prototype.
+
+
  [[Use Cases]]
 
  **Expense Claims / Overall** 
 
   5 out of 6
-
-Update: Feb 20, 2015:
-
-We chose this because Claims are the main concept behind the whole application so this has to be done. This allows us to produce a reasonably functional prototype.
 
  - [US01.01.01 Record name, Start Date and End Date](user-stories#us010101)
 
@@ -99,6 +100,11 @@ We chose this because Claims are the main concept behind the whole application s
 
 ### **Project Part 5**
 User stories and use cases to be done later in project part 5
+
+Update: Feb 20, 2015:
+
+These tasks are less important because support for the Approver end requires only slight modification to what will already have been implemented. Also, the receipt and offline modes are additional options that won't impend on the rest of the flow of the application.
+
 
 **Expense Claims / Overall** 
 
