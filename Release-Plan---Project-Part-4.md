@@ -10,18 +10,22 @@ We were not able to finish all the use cases we planned to finish by project par
   6 out of 6
 
  - [US01.01.01 Record name, Start Date and End Date](user-stories#us010101)
-(Usecase 1)
+(Use case 1)
 
  - [US01.02.01 Record Destinations and Associated Reasons](user-stories#us010201)
-(Usecase 1)
+(Use case 1)
 
- - [US01.03.01 View Expense and its Details](user-stories#us010301)
+ - [US01.03.01 View Expense Claim and its Details](user-stories#us010301)
+(Use case 2)
 
  - [US01.04.01 Edit Expense Claim](user-stories#us010401)
+(Use case 3)
 
  - [US01.05.01 Delete Expense Claim](user-stories#us010501)
+(Use case 4)
 
  - [US01.06.01 Save Data](user-stories#us010601)
+(use case 5)
 
 **Expense Claims / Listing**
 
