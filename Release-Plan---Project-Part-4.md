@@ -78,14 +78,12 @@ These use cases were the ones we put off for later plus the ones we were not abl
 
 **Expense Claims / Listing**
 
-  1 out of 2
 
  - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) 
 (Use case 6)
 
 **Expense Claims / Tags**
 
-  2 out of 3
 
   - [US03.01.01 Give Tags to Expense Claim](user-stories#us030101)
 (Use case 7)
