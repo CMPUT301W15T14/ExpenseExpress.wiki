@@ -7,7 +7,7 @@ We were not able to finish all the use cases we planned to finish by project par
 
  **Expense Claims / Overall** 
 
-  5 out of 6
+  6 out of 6
 
  - [US01.01.01 Record name, Start Date and End Date](user-stories#us010101)
 
