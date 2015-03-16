@@ -19,6 +19,8 @@ We were not able to finish all the use cases we planned to finish by project par
 
  - [US01.05.01 Delete Expense Claim](user-stories#us010501)
 
+ - [US01.06.01 Save Data](user-stories#us010601)
+
 **Expense Claims / Listing**
 
   1 out of 2
@@ -74,10 +76,22 @@ User stories and use cases to be done later in project part 5
 
 These use cases were the ones we put off for later plus the ones we were not able to finish in project part 4.
 
-**Expense Claims / Overall** 
+**Expense Claims / Listing**
 
-  - [US01.06.01 Save Data](user-stories#us010601)
+  1 out of 2
 
+ - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) 
+(Use case 6)
+
+**Expense Claims / Tags**
+
+  2 out of 3
+
+  - [US03.01.01 Give Tags to Expense Claim](user-stories#us030101)
+(Use case 7)
+
+  - [US03.03.01 Filter Expense Claim by Tags](user-stories#us030301)
+(Use case 9)
 
 **Expense Items / Receipts**
 
