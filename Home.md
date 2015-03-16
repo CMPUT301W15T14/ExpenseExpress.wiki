@@ -9,6 +9,6 @@ Welcome to the ExpenseExpress wiki!
 
 [[Glossary]]
 
-[[Release Plan]]
+[[Release Plan - Project Part 4]]
 
 [[UML]]
