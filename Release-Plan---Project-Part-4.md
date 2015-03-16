@@ -1,10 +1,7 @@
-### **Project Part 4 - TO DO**
+### **Project Part 4 - Completed**
 The major user stories and use cases to be completed by project part 4
 
-Update: Feb 20, 2015:
-
-We chose this because Claims and their applicable expenses are the main concept behind the whole application so this has to be done. This allows us to produce a reasonably functional prototype.
-
+We were not able to finish all the use cases we planned to finish by project part 4 outlined in the release plan for project part 2. So we did the use cases that we thought were the most important. Therefore we left out anything to do with statuses.
 
  [[Use Cases]]
 
@@ -24,27 +21,19 @@ We chose this because Claims and their applicable expenses are the main concept 
 
 **Expense Claims / Listing**
 
-  2 out of 2
+  1 out of 2
 
  - [US02.01.01 List Expense Claims](user-stories#us020101)
 (Use case 6)
 
- - [US02.02.01 Sort Expense Claims by Starting Date](user-stories#us020201) 
-(Use case 6)
 
 **Expense Claims / Tags**
 
-  3 out of 3
-
-  - [US03.01.01 Give Tags to Expense Claim](user-stories#us030101)
-(Use case 7)
+  1 out of 3
 
   - [US03.02.01 Manage Tags](user-stories#us030201)
 (Use case 8)
  
-  - [US03.03.01 Filter Expense Claim by Tags](user-stories#us030301)
-(Use case 9)
-
 **Expense Items / Overall**
   
   8 out of 8
@@ -80,6 +69,26 @@ We chose this because Claims and their applicable expenses are the main concept 
   - [US05.01.01 List Expense Items](user-stories#us050101)
 (Use case 16)
 
+### **Project Part 5 - TO DO**
+User stories and use cases to be done later in project part 5
+
+These use cases were the ones we put off for later plus the ones we were not able to finish in project part 4.
+
+**Expense Claims / Overall** 
+
+  - [US01.06.01 Save Data](user-stories#us010601)
+
+
+**Expense Items / Receipts**
+
+  - [US06.01.01 Take and Attach a Receipt to an Expense Item](user-stories#us060101)
+
+  - [US06.02.01 View Receipt for a Expense Item](user-stories#us060201)
+
+  - [US06.03.01 Edit Receipt for a Expense Item](user-stories#us060301)
+
+  - [US06.04.01 Receipt Image File under 65536 bytes](user-stories#us060401)
+
 **Expense Claims / Statuses**
 
   - [US07.01.01 Submit a Claim for Approval](user-stories#us070101)
@@ -96,29 +105,6 @@ We chose this because Claims and their applicable expenses are the main concept 
 
   - [US07.05.01 View Name of the Approver and their comments](user-stories#us070501)
 (Use case 21, 22)
- 
-
-### **Project Part 5**
-User stories and use cases to be done later in project part 5
-
-Update: Feb 20, 2015:
-
-These tasks are less important because support for the Approver end requires only slight modification to what will already have been implemented. Also, the receipt and offline modes are additional options that won't impend on the rest of the flow of the application.
-
-
-**Expense Claims / Overall** 
-
-  - [US01.06.01 Save Data](user-stories#us010601)
-
-**Expense Items / Receipts**
-
-  - [US06.01.01 Take and Attach a Receipt to an Expense Item](user-stories#us060101)
-
-  - [US06.02.01 View Receipt for a Expense Item](user-stories#us060201)
-
-  - [US06.03.01 Edit Receipt for a Expense Item](user-stories#us060301)
-
-  - [US06.04.01 Receipt Image File under 65536 bytes](user-stories#us060401)
 
 **Expense Claims / Approval**
 
@@ -137,6 +123,8 @@ These tasks are less important because support for the Approver end requires onl
   - [US08.07.01 Return Submitted Claim as not Approved](user-stories#us080701)
 
   - [US08.08.01 Approve a Submitted Expense Claim](user-stories#us080801)
+
+
 
 **Expense Claims / Offline**
 
