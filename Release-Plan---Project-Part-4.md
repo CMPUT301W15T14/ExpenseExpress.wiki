@@ -10,8 +10,10 @@ We were not able to finish all the use cases we planned to finish by project par
   6 out of 6
 
  - [US01.01.01 Record name, Start Date and End Date](user-stories#us010101)
+(Usecase 1)
 
  - [US01.02.01 Record Destinations and Associated Reasons](user-stories#us010201)
+(Usecase 1)
 
  - [US01.03.01 View Expense and its Details](user-stories#us010301)
 
