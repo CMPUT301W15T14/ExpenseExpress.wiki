@@ -1,4 +1,4 @@
-# Code Base -- (3/3)
+# Code Base -- Excellent (3/3)
   * clean good code
   * at least half requirements implemented
   * consistent
