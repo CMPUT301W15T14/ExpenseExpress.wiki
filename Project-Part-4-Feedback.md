@@ -10,9 +10,10 @@
 # Documentation -- Satisfactory/Good (0.5/1)
   * Several classes and methods are missing documentation/Javadoc
 
-# Test Cases -- Incomplete (0/2)
+# Test Cases -- Good (2/2)
   * There but I can't run them
-  * Let's take a look together at the next team meeting and we can give a new mark
+  * Let's take a look together at the next team meeting and I can give a new mark
+  # EDIT: Ran in team meeting. Seems like most of part four use cases are tested. Don't see tests for filtering and editing? For part 5, make it more explicit about which files/methods are testing which use cases. This will make it clearer that the use cases are actually all covered, and an Excellent grade states "clearly comprehensive." Make sure to add tests for all part 5 requirements (including new requirements). 
 
 # OOA -- Good (1/2)
   * The model, view, and controller classes are very nicely identified
@@ -26,5 +27,5 @@
 
 # Responding to Feedback -- Excellent (1/1)
   
-# Summary -- (7.5/10)
-  * subject to change when we go over your test cases together
+# Summary -- (9.5/10)
+  * good job
