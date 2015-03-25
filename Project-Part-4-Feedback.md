@@ -13,7 +13,7 @@
 # Test Cases -- Good (2/2)
   * There but I can't run them
   * Let's take a look together at the next team meeting and I can give a new mark
-  # EDIT: Ran in team meeting. Seems like most of part four use cases are tested. Don't see tests for filtering and editing? For part 5, make it more explicit about which files/methods are testing which use cases. This will make it clearer that the use cases are actually all covered, and an Excellent grade states "clearly comprehensive." Make sure to add tests for all part 5 requirements (including new requirements). 
+  # EDIT: Ran in team meeting. Seems like most of part four use cases are tested. Don't see tests for filtering and editing? For part 5, make it more explicit about which files/methods are testing which use cases. This will make it clearer that the use cases are actually all covered, and an Excellent grade states "clearly comprehensive." Make sure to add tests for all part 5 requirements, including new requirements (before you code them: TDD!). 
 
 # OOA -- Good (1/2)
   * The model, view, and controller classes are very nicely identified
