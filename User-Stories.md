@@ -147,3 +147,13 @@ As an approver, I want to approve a submitted expense claim that was approved, d
 
 ### US09.01.01
 As a claimant, I want to make and work on expense claims and items while offline, and [push](Glossary#push) application and expense information online once I get connectivity.
+
+## Geolocation
+### US10.01.01 added 2015-03-23
+As a claimant, I want to set my home geolocation.
+
+### US10.02.01 added 2015-03-23
+As a claimant, I want to specify a geolocation assisted by my mobile device (e.g., GPS) or manually using a map.
+
+### US10.03.01 added 2015-03-23
+As a claimant, I want to view any set or attached geolocation using a map.
