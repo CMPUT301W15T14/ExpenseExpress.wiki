@@ -15,7 +15,7 @@ Basic Flow:|1. User presses "Create New Claim" button
 ||3. User presses "Finish Creating Claim" button
 Exception:|1. if data entry incomplete
 Test Description| put's data into claim and tests to see if claim outputs the same data
-Test Source | [ClaimDataInputTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimDataInputTest.java) + [ClaimDestinationTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimDestinationTest.java)
+Test Source | [TestClaimModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimModel.java) 
 
 
 
@@ -55,8 +55,7 @@ Related User Stories:| [US01.02.01](user-stories#us010201)
 ||3. User presses "Finish Editing Claim" button
 |Exception:|1. Data input(s) left blank
 Test Description| Test presses button so see if it works. It should only work if claim is editable
-Test Source | [PressEditButtonTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/PressEditButtonTest.java)
-
+Test Source | [TestClaimModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimModel.java) 
 
 
 |UC 4|    |
@@ -75,7 +74,7 @@ Related User Stories:| [US01.02.01](user-stories#us010201)
 ||2. Item is deleted
 |Exception:|N/A
 Test Description| Tests to see if delete button works when claim isn't editable as well as if claim is actually removed when delete button is Editable
-Test Source | [PressDeleteButtonTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/PressDeleteButtonTest.java)
+Test Source | [TestClaimModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimModel.java) 
 
 
 |UC 5|    |
@@ -91,7 +90,7 @@ Related User Stories:| [US01.06.01](user-stories#us010601)
 ||2. User opens app to find that nothing is lost
 |Exception:|N/A
 |Test Description| Tests to see if data remains in the system upon app close and re-open
-|Test Source | [DataSavedTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/DataSavedTest.java)
+|Test Source | [TestDataSaved](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestDataSaved.java)
 
 
 
@@ -134,7 +133,7 @@ Basic Flow:|1. The user starts at maim page that shows a list of expense items
 Exception:|1. "Claim does not exist"
 ||1.1 System initiates user to create a new claim.
 Test Descriptions:|Add tags into the tag list in the claim model class and then return the list to see if the tags were added properly.
-Test Source:|[GiveTagsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/GiveTagsTest.java)
+Test Source | [TestClaimModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimModel.java) 
 
 
 
@@ -157,7 +156,7 @@ Basic Flow:|1. User starts at the main page
 Test Descriptions:|Add a tag into a arraylist called tags and return that tag to see if it was added properly
 ||Rename that tag and return it again to see if it was renamed
 ||Delete that tag and check if the list is empty or not
-Test Source:|[ManageTagsTest] (https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ManageTagsTest.java)
+Test Source:|[TestClaimModel] (https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimTagModel.java)
 
 
 
@@ -177,7 +176,7 @@ Basic Flow:|1. User starts at the main page
 Exception:|1. "tag does not exist"
 ||1.1 System initiates user manage tags
 Test Descriptions:|Add a tag into a arraylist called tags. Using that tag return all expense claims with the same tag in its tag list.
-Test Source:|[FilterByTagsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/FilterByTagsTest.java)
+Test Source | [TestClaimModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimModel.java) 
 
 
 
@@ -204,7 +203,7 @@ Exception:| 1. Claim does not exist
 Test Description| Tests adding multiple expenses
 || Tests Removing multiple expenses
 || Tests Setting fields for multiple expenses when initializing them
-Test Source |[AddInializeRemoveMultipleExpensesTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/AddInializeRemoveMultipleExpensesTest.java) 
+Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
 
 
 
@@ -225,7 +224,7 @@ Exception:|1. No expense items associated with claim
 ||1.1. Open dialog to create new expense claim
 Test Description| Tests whether category is properly set
 || Tests the predefined list of category's existence
-Test Source |[ExpenseCategoryTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCategoryTest.java) 
+Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
 
 |UC 12|    |
 |---|---|
@@ -244,7 +243,7 @@ Exception:|1. No expense items associated with claim
 ||1.1. Open dialog to create new expense claim
 Test Description| Tests whether currency is properly set
 || Tests the predefined list of currency's existence
-Test Source |[ExpenseCurrencyTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseCurrencyTest.java)
+Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
 
 |UC 13|    |
 |---|---|
@@ -262,7 +261,7 @@ Basic Flow:|1. User taps the Flag button for a specific expense
 Exception:|1. No expense items associated with claim
 ||1.1. Open dialog to create new expense claim
 Test Description| Tests raising and removing the flag
-Test Source |[IncompletenessFlagTest.java](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/IncompletenessFlagTest.java)
+Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
 
 |UC 14|    |
 |---|---|
@@ -296,7 +295,7 @@ Basic Flow:|1. User taps one of the expense item's fields other than category an
 Exception:|1. Status is not _In Progess_ or _Returned_.
 ||1.1. User shouldn't have been allowed to open a dialog to edit the fields
 Test Description| Tests setting the fields of an expense properly after they are initialized to the intial values the user gave
-Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
+Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
 
 |UC 16|    |
 |---|---|
@@ -329,7 +328,7 @@ Exception:|1. No camera detected or Receipt over 65536 bytes
 ||2. No photo in album.
 Test Description| 1.Take or choose a photo and add it to an expense. 
 |
-Test Source |[ExpenseReceiptTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ExpenseReceiptTest.java) 
+Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
 
 
 
@@ -543,7 +542,7 @@ Basic Flow:|1. User invokes UC 23
 Test Description| Test whether claim updates.
 || Test whether Approvers claim list updates properly.
 || Check attached comments.
-Test Source |[ApproveClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ApproveClaimTest.java) 
+Test Source |[TestApproverModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestApproverModel.java) 
 
 
 
@@ -564,11 +563,13 @@ Test Description| 1.Setup a expense.
 |
 Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)
 
+# New Use Cases for the new requirements
 |UC 30|    |
 |---|---|
-|Use case name:| Home Geolocation
+|Use case name:| Set Home Geolocation
 Related User Stories:| [US10.01.01](user-stories#us100101)
-|Brief description:| Claimant can set their home location
+|| [US10.02.01](user-stories#us100201)
+|Brief description:| Claimant can set their home location via GPS or manually using a map
 |Triggering event:| Claimant want to set their home geolocation
 |Actors:|Claimant
 |Preconditions:| N/A
@@ -577,4 +578,19 @@ Basic Flow:|1. Click set geolocation
            |2. 
 Exception:|1.None 
 Test Description|
-Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)  
+Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)
+
+|UC 31|    |
+|---|---|
+|Use case name:| View Geolocation
+Related User Stories:| [US10.03.01](user-stories#us100301)
+|Brief description:| Claimant can view any set or attached geolocation using a map
+|Triggering event:| Claimant wants to view geolocation
+|Actors:|Claimant
+|Preconditions:| N/A
+|Postconditions:| Claimant set location
+Basic Flow:|1. Long Click on a claim then select details
+           |2. Click view geolocation on the claim's details page
+Exception:|1.None 
+Test Description|
+Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)    
