@@ -547,6 +547,23 @@ Test Source |[ApproveClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress
 
 
 
+|UC 29|    |
+|---|---|
+|Use case name:| Offline Work on Expense Claims
+Related User Stories:| [US09.01.01](user-stories#us090101)
+|Brief description:| Claimant can edit or add expense claims and items while not connected to a Internet and push application and expense information online once get connectivity.
+|Triggering event:| while offline, the expense can be edit but not pushed. Once it goes online, all edited expense will be pushed up to date.
+|Actors:|Claimant
+|Preconditions:| No Internet access.
+|Postconditions:| Claimant can add and edit expense claim and items.
+Basic Flow:|1.While offline click edit expense or add expense.
+Exception:|1.None 
+Test Description| 1.Setup a expense.
+||2. Edit it while offline.
+||3. Edit it while online.
+|
+Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)
+
 |UC 28|    |
 |---|---|
 |Use case name:| Offline Work on Expense Claims
@@ -562,4 +579,4 @@ Test Description| 1.Setup a expense.
 ||2. Edit it while offline.
 ||3. Edit it while online.
 |
-Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java) 
+Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)  
