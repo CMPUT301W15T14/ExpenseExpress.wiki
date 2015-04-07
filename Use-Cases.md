@@ -33,7 +33,7 @@ Basic Flow:|1. Claimant start at the main screen
 ||3. Goes to the summary screen containing the claim's details  
 |Exception:|N/A 
 |Test Description| Tests to see if claim data is output and is same as input
-|Test Source:| [ClaimViewTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimViewTest.java)
+|Test Source:| [ViewClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewClaimTest.java)
 
 
 
@@ -111,7 +111,7 @@ Exception:|1. "Claim does not exist"
 Test Description| Test visibility of the claim list.
 || Test adding/removing claims to the list.
 || Test the proper ordering of claims in the list.
-Test Source |[ListExpenseClaimsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseClaimsTest.java) 
+Test Source |[ViewClaimListTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewClaimListTest.java)
 
 
 
@@ -155,7 +155,7 @@ Basic Flow:|1. User starts at the main page
 Test Descriptions:|Add a tag into a arraylist called tags and return that tag to see if it was added properly
 ||Rename that tag and return it again to see if it was renamed
 ||Delete that tag and check if the list is empty or not
-Test Source:|[TestClaimModel] (https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimTagModel.java)
+Test Source:|[TestClaimTagModel] (https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimTagModel.java)
 
 
 
@@ -276,7 +276,7 @@ Basic Flow:|1. User selects an expense item
 Exception:|1. No expense items associated with claim
 ||1.1. Open dialog to create new expense claim
 Test Description| Tests getting the detail fields after they have been initialized
-Test Source |[ViewEditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ViewEditExpenseTest.java) 
+Test Source |[ViewExpenseItemsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewExpenseItemsTest.java) 
 
 |UC 15|    |
 |---|---|
@@ -310,7 +310,7 @@ Basic Flow:|1. Claimant click on a claim in claimlist.
 Exception:|1. No expense items in the claimed date range.
 Test Description| 1. Provide some of expenses with different dates <br> 2.Provide a date range for a claim. <br> 3.Check which of those expenses are in that date range <br> 4.Dispaly all the details to claimnat(category, the textual description, amount spent, unit of currency). <br> 5. If any information is missing, show status as incomplete otherwise it will show compelete and show if there is a photo receipt is attached.
 |
-Test Source |[ListExpenseItemTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseItemsTest.java) 
+Test Source |[ViewExpenseItemListTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewExpenseItemListTest.java) 
 
 |UC 17|    |
 |---|---|
@@ -327,7 +327,7 @@ Exception:|1. No camera detected or Receipt over 65536 bytes
 ||2. No photo in album.
 Test Description| 1.Take or choose a photo and add it to an expense. 
 |
-Test Source |[TestExpenseModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestExpenseModel.java) 
+Test Source |[TestReceiptModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestReceiptModel.java) 
 
 
 
@@ -363,7 +363,7 @@ Basic Flow:|1. when editing an expense click on "delete receipt" button.
 Exception:|2. No photo receipt.
 Test Description| 1. Click "delete receipt" button, it shows a message "receipt has been deleted".The photo will not be shown. 
 |
-Test Source |[EditExpenseTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/EditExpenseTest.java) 
+Test Source |[TestReceiptModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestReceiptModel.java) 
 
 
 
@@ -577,7 +577,7 @@ Basic Flow:|1. Click set geolocation
            |2. 
 Exception:|1.None 
 Test Description|
-Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)
+Test Source |N/A
 
 |UC 31|    |
 |---|---|
