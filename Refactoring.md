@@ -11,4 +11,6 @@ Another common field that was flagged for being a long method, were situations w
 The Type Checking utility returned no errors.
 
 ## Feature Envy: 
+The Feature Envy utility recommened Moving Methods on all  of our controllers. This is most likely because our controllers manipulate their respective model classes. Since these methods are required in order to maintain MVC, we did not apply any of the recommended refactoring methods. There would be no way of moving these methods without breaking our Activities.
+
 
