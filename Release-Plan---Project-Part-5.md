@@ -147,3 +147,19 @@ These use cases were the ones we put off for later plus the ones we were not abl
 **Expense Claims / Offline**
 
   - [US09.01.01 Offline Work on Expense Claims](user-stories#us090101)
+
+**Newly added Requirements**
+
+ - [US01.07.01 Destination Geolocation](user-stories#us010701)
+
+ - [US02.03.01 Color code claims based on distance from home location](user-stories#us020301)
+
+ - [US04.09.01 optionally attach a geolocation to a expense item](user-stories#us040901)
+
+ - [US08.09.01 Approver cannot approve or return their own claims](user-stories#us080901)
+
+ - [US10.01.01 set home geolocation](user-stories#us100101)
+
+ - [US10.02.01 specify a geolocation via GPS or manually using a map](user-stories#us100201)
+
+ - [US10.03.01 view geolocation](user-stories#us100301)
