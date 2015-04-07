@@ -1,0 +1,1 @@
+Comparing the commits for 66cd640938412de182cb6abdf5437687b526ec42 and 3ead3801510bca84d8660f8cd5129580aa2a79f1, the power consumption has changed significantly with a rating of (0.05 ≤ p-value < 0.10).
