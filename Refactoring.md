@@ -8,7 +8,7 @@ The Long Method utility also recommended the Extract method. A majority of the f
 Another common field that was flagged for being a long method, were situations where we called Mode.get() in order to determine which form of operations(Approver, Claimant, or Offline modes...) to conduct. Since the functionality within these if-else clauses changed case-by-case, there is no 'better' way to refactor any of these methods.
 
 ## Type Checking:
-
+The Type Checking utility returned no errors.
 
 ## Feature Envy: 
 
