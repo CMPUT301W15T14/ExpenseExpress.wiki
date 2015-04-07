@@ -567,8 +567,8 @@ Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob
 |UC 30|    |
 |---|---|
 |Use case name:| Set Home Geolocation
-Related User Stories:| [US10.01.01](User-Stories#us100101)
-|| [US10.02.01](user-stories#us100201)
+Related User Stories:| [US10.01.01](User-Stories#us100101-added-2015-03-23)
+|| [US10.02.01](User-Stories#us100201-added-2015-03-23)
 |Brief description:| Claimant can set their home location via GPS or manually using a map
 |Triggering event:| Claimant want to set their home geolocation
 |Actors:|Claimant
@@ -583,7 +583,7 @@ Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob
 |UC 31|    |
 |---|---|
 |Use case name:| View Geolocation
-Related User Stories:| [US10.03.01](user-stories#us100301)
+Related User Stories:| [US10.03.01](User-Stories#us100301-added-2015-03-23)
 |Brief description:| Claimant can view any set or attached geolocation using a map
 |Triggering event:| Claimant wants to view geolocation
 |Actors:|Claimant
