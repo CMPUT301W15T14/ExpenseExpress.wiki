@@ -77,6 +77,7 @@ Test Description| Tests to see if delete button works when claim isn't editable 
 Test Source | [TestClaimModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestClaimModel.java) 
 
 
+
 |UC 5|    |
 |---|---|
 |Use case name:| User Data Kept
@@ -91,8 +92,6 @@ Related User Stories:| [US01.06.01](user-stories#us010601)
 |Exception:|N/A
 |Test Description| Tests to see if data remains in the system upon app close and re-open
 |Test Source | [TestDataSaved](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestDataSaved.java)
-
-
 
 |UC 6|    |
 |---|---|
@@ -388,7 +387,7 @@ Test Descriptions:|create a expense claim
 ||try to submit an incomplete expense claim and check to see if it is allowed
 ||complete the expense claim and submit it. Return the status to check to see if it is submitted
 ||try to edit the claim and see if it allows the user to do it
-Test Source:|[SubmitClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/SubmitClaimTest.java)
+Test Source:|[TestServerConnectivity](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestServerConnectivity.java)
 
 
 
@@ -411,7 +410,7 @@ Exception:|1. No submitted claims
 Test Descriptions:|Create a expense claim and submit it
 ||Return the expense claim and change its status to returned. Return the status and see if it is the status returned
 ||Attempt to edit the expense claim and then return the expense claim to see if it has changed
-Test Source:|[ReturnClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ReturnClaimTest.java)
+Test Source:|[TestStatusModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestStatusModel.java)
 
 
 
@@ -434,7 +433,7 @@ Exception:|1. No submitted claims
 Test Descriptions:|Create a expense claim and submit it
 ||Change the status of the submitted expense claim to approved. Return the status and check if it is approved
 ||try to edit the claim and see if it allows the user to do it
-Test Source:|[ApprovedClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ApproveClaimTest.java)
+Test Source:|[TestStatusModel](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/TestStatusModel.java)
 
 
 
@@ -456,7 +455,7 @@ Exception:|1. "Claim does not exist"
 Test Description| Test visibility of the claim list.
 || Test updating of the claims list.
 || Test the proper ordering of claims in the list.
-Test Source |[ListExpenseClaimsTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpenseClaimsTest.java) 
+Test Source |[ViewClaimListTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewClaimListTest.java) 
 
 
 
@@ -475,7 +474,7 @@ Basic Flow:|1. User invokes UC 23
 ||4. System loads information related to the claim.
 ||5. System displays all details of the selected claim. 
 Test Description| Check information contained within summary activity.
-Test Source |[ClaimSummaryTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ClaimSummaryTest.java) 
+Test Source |[ViewClaimTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewClaimTest.java) 
 
 
 
@@ -498,7 +497,7 @@ Exception:|1. "Claim does not exist"
 Test Description| Test visibility of the expense list.
 || Test updating of the expense list.
 || Test the proper ordering of expenses in the list.
-Test Source |[ListExpensesTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/ListExpensesTest.java) 
+Test Source |[ViewExpenseItemTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/src/team14/expenseexpress/test/ViewExpenseItemListTest.java) 
 
 
 
@@ -593,4 +592,74 @@ Basic Flow:|1. Long Click on a claim then select details
            |2. Click view geolocation on the claim's details page
 Exception:|1.None 
 Test Description|
-Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)    
+Test Source |[OfflineTest](https://github.com/CMPUT301W15T14/ExpenseExpress/blob/master/JUnit%20Tests/OffLineTest.java)
+
+
+|UC 32|    |
+|---|---|
+|Use case name:| Attach Geolocation to Destination
+Related User Stories:| [US01.07.01](user-stories#us010701)
+|Brief description:| User can attach a geolocation to destination via GPS or map
+|Triggering event:| User add new destination
+|Actors:| Claimant(User)
+|Preconditions:| Create a Claim
+|Postconditions:| Destination has a geolocation
+|Basic Flow:|1. User click edit claim
+||2. User then click add destination
+||3. User can pick whether to use GPS or a map to attach geolocation to the destination
+|Exception:|Place Does not Exists
+|Test Description| 
+|Test Source | N/A
+
+
+
+|UC 33|    |
+|---|---|
+|Use case name:| Color code claim by distance away from home location
+Related User Stories:| [US02.03.01](user-stories#us020301)
+|Brief description:| Claims will be color coded to let the user know each claims rough distance from home location
+|Triggering event:| When a claim is created and shows on the claim list
+|Actors:| Claimant(User)
+|Preconditions:| There are existing Claim
+|Postconditions:| each claim is color coded
+|Basic Flow:|1. User add a claim with all the fields completed
+||2. User goes to the claim list page and see color coded claims
+|Exception:|N/A
+|Test Description| 
+|Test Source | N/A
+
+
+
+|UC 34|    |
+|---|---|
+|Use case name:| Expense item geolocation
+Related User Stories:| [US04.09.01](user-stories#us040901)
+|Brief description:| Optionally attach a geolocation to an expense item
+|Triggering event:| User add an expense item
+|Actors:| Claimant(User)
+|Preconditions:| There is a existing claim
+|Postconditions:| Expense item has a geolocation
+|Basic Flow:|1. User add a claim with all the fields completed
+||2. User add a expense item
+||3. User has the option to add geolocation via GPS or by Map
+|Exception:|Place does not exist
+|Test Description| 
+|Test Source | N/A
+
+
+
+|UC 35|    |
+|---|---|
+|Use case name:| Approver Restrictions
+Related User Stories:| [US08.09.01](user-stories#us080901)
+|Brief description:| A Approver cannot approve or return their own claims
+|Triggering event:| Approver wants to return or approve a claim
+|Actors:| Approver
+|Preconditions:| approver returns or approve their own claims
+|Postconditions:| gives a warning to the approver saying not allowed
+|Basic Flow:|1. apporver selects a claim
+||2. approver submits claim
+||3. if claim was made by the approver then warn the approver
+|Exception:|
+|Test Description| 
+|Test Source | N/A                    
