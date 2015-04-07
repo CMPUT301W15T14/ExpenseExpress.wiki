@@ -14,3 +14,5 @@ The Type Checking utility returned no errors.
 The Feature Envy utility recommened Moving Methods on all  of our controllers. This is most likely because our controllers manipulate their respective model classes. Since these methods are required in order to maintain MVC, we did not apply any of the recommended refactoring methods. There would be no way of moving these methods without breaking our Activities.
 
 
+
+[REFACTORED COMMIT](https://github.com/CMPUT301W15T14/ExpenseExpress/commit/9c33488335cbfe1c3e8df36cb8a093c88eb2f788)
