@@ -1,3 +1,13 @@
+### **Project Part 5 - After**
+Status of the App: ~90% done
+We were able to finish all of the requirements, but were not able to completely fix minor bugs.
+Therefore in the next iteration (if we ever get to it) we will fix the bugs and fine tune our app.
+We will also redesign our UI to make it more user friendly.
+
+Overall the team is happy with the work we have done. Cheers.
+
+
+
 ### **Project Part 4 - Completed**
 The major user stories and use cases to be completed by project part 4
 
