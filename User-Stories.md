@@ -36,6 +36,9 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 ### US01.06.01
 As a claimant, I want entered information to be remembered, so that I do not lose data.
 
+### US01.07.01 added 2015-03-23
+As a claimant, I want to attach a geolocation to a destination.
+
 ## Expense Claims / Listing
 
 ### US02.01.01
@@ -44,10 +47,13 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 ### US02.02.01
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
 
+### US02.03.01 added 2015-03-23
+As a claimant, I want the list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel.
+
 ## Expense Claims / Tags
 
-### US03.01.01
-As a claimant, I want to give an expense claim one zero or more alphanumeric tags, so that claims can be organized by me into groups.
+### US03.01.01 updated 2015-02-09
+As a claimant, I want to give an expense claim zero or more alphanumeric tags, so that claims can be organized by me into groups.
 
 ### US03.02.01
 As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.
@@ -81,10 +87,13 @@ As a claimant, I want to delete an expense item while changes are allowed.
 ### US04.08.01
 As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
 
+### US04.09.01 added 2015-03-23
+As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.
+
 ## Expense Items / Listing
 
-### US05.01.01
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
+### US05.01.01 updated 2015-03-23
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, whether there is an attached geolocation, and incompleteness indicator.
 
 ## Expense Items / Receipts
 
@@ -114,8 +123,8 @@ As a claimant, I want a submitted expense claim that was not approved to be deno
 ### US07.04.01
 As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).
 
-### US07.05.01
-As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.
+### US07.05.01 updated 2015-03-28
+As a claimant, I want to see the name of the approver and any a list of all comment(s) from the approver, ordered by most recent first, on a returned or approved claim.
 
 ## Expense Claims / Approval
 
@@ -142,6 +151,9 @@ As an approver, I want to return a submitted expense claim that was not approved
 
 ### US08.08.01
 As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.
+
+US08.09.01 added 2015-02-12
+As an approver, I want to ensure I cannot return or approve an expense claim for which I am the claimant.
 
 ## Expense Claims / Offline
 
