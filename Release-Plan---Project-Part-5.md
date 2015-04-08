@@ -88,7 +88,7 @@ We also made the map API emulator friendly :)
   - [US05.01.01 List Expense Items](user-stories#us050101)
 (Use case 16)
 
-### **Project Part 5 - TO DO**
+### **Project Part 5 - MOSTLY COMPLETE**
 User stories and use cases to be done later in project part 5
 
 These use cases were the ones we put off for later plus the ones we were not able to finish in project part 4.
