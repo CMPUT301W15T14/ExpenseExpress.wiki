@@ -1,5 +1,5 @@
 ### **Project Part 5 - After**
-Status of the App: ~90% done
+Status of the App: ~97% done
 We were able to finish all of the requirements, but were not able to completely fix minor bugs.
 Therefore in the next iteration (if we ever get to it) we will fix the bugs and fine tune our app.
 We will also redesign our UI to make it more user friendly.
@@ -11,7 +11,8 @@ Overall the team is happy with the work we have done. Cheers.
 ### **Project Part 4 - Completed**
 The major user stories and use cases to be completed by project part 4
 
-We were not able to finish all the use cases we planned to finish by project part 4 outlined in the release plan for project part 2. So we did the use cases that we thought were the most important. Therefore we left out anything to do with statuses.
+We were not able to finish all the use cases we planned to finish by project part 4 outlined in the release plan for project part 2. So we did the use cases that we thought were the most important.
+We also made the map API emulator friendly :) 
 
  [[Use Cases]]
 
