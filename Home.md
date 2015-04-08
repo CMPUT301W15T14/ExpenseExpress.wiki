@@ -1,6 +1,4 @@
 Welcome to the ExpenseExpress wiki!
-
-### Project Part 4
 [[User Stories]]
 
 [[Use Cases]]
