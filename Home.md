@@ -11,6 +11,8 @@
 
 [[UML Project Part 5]]
 
+[[Sequence Diagram]]
+
 [JUnit - Project Part 5](https://github.com/CMPUT301W15T14/ExpenseExpress/tree/master/src/team14/expenseexpress/test)
 
 [[Refactoring]]
