@@ -1,4 +1,4 @@
-Welcome to the ExpenseExpress wiki!
+# Welcome to the ExpenseExpress wiki!
 [[User Stories]]
 
 [[Use Cases]]
