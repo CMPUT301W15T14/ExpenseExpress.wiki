@@ -42,6 +42,7 @@
 # Git Use -- Good (1/1)
   * could be more consistent
 
-# Promo Video -- None
+# Promo Video -- Good (1/2)
+  * doesn't promote the app, but does demonstrate
 
-# Summary -- (14/20)
+# Summary -- (15/20)
